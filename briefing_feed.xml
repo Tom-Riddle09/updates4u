@@ -3,7 +3,62 @@
   <id>urn:briefing:personal-daily-briefing</id>
   <title>My Daily Briefing</title>
   <link rel="self" href="https://raw.githubusercontent.com/Tom-Riddle09/updates4u/main/briefing_feed.xml"/>
-  <updated>2026-12-05T16:28:59Z</updated>
+  <updated>2026-12-07T20:56:34Z</updated>
+  <entry>
+    <id>urn:briefing:briefing-07-Dec-2026</id>
+    <title>Daily Briefing — 07 Dec 2026</title>
+    <updated>2026-12-07T20:56:34.255388+00:00</updated>
+    <published>2026-12-07T20:56:34.255388+00:00</published>
+    <content type="text">📰 Daily Briefing — 07 Dec 2026
+
+💼 CAREER (Cybersecurity + Employed Individual)
+• AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets — Threat actors are using LLM-assisted workflows to conduct faster, multi-stage attacks, compromising Apereo CAS servers and stealing 9,000 MFA secrets. (The Hacker News)
+  🔗 https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html
+• TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution — TeamViewer released security updates fixing a maximum severity CVSS 10.0 vulnerability chain that permits network-based remote code execution. (The Hacker News)
+  🔗 https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html
+• New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available — Microsoft is warning of an actively exploited, unpatched zero-day flaw in on-premises Exchange Server's Outlook Web Access interface. (The Hacker News)
+  🔗 https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html
+• Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned — Apache disclosed a critical unpatched authentication flaw with a 9.8 CVSS score in its Submarine machine learning platform. (The Hacker News)
+  🔗 https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html
+
+💰 FINANCE (India + Global)
+• India bonds track Treasuries higher, RBI cash infusion bets rise — Indian bond prices rose tracking US Treasuries as investors increased bets on potential liquidity infusions and rate decisions by the RBI. (Economic Times Markets)
+  🔗 https://economictimes.indiatimes.com/markets/bonds/india-bonds-track-treasuries-higher-rbi-cash-infusion-bets-rise/articleshow/136529800.cms
+• Rupee rises 31 paise to 92.72 against US dollar amid stocks rally — The Indian rupee appreciated by 31 paise to 92.72 against the US dollar, supported by domestic equity gains and foreign portfolio inflows. (Economic Times Markets)
+  🔗 https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-rises-31-paise-to-92-72-against-us-dollar-amid-stocks-rally/articleshow/136526125.cms
+• Gold slips from 2-week high as dollar strengthens ahead of US Fed meet: Should investors book profits or stay invested? — Gold and silver retreated from recent highs as the US dollar strengthened ahead of the upcoming Federal Reserve policy meeting. (LiveMint Markets)
+  🔗 https://www.livemint.com/market/commodities/gold-slips-from-2-week-high-as-dollar-strengthens-ahead-of-us-fed-meet-should-investors-book-profits-or-stay-invested-11796647974290.html
+• US stocks today: US stocks slide as AI trade faces fresh scrutiny, Tesla plunges 11% after SpaceX deal collapse — Major US indices fell amid renewed scrutiny of the AI trade and an 11% drop in Tesla stock following collapsed merger talks with SpaceX. (Economic Times Markets)
+  🔗 https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-today-nasdaq-falls-1-at-open-as-ai-jitters-linger-tesla-drops/articleshow/136533168.cms
+
+🇮🇳 INDIA NEWS
+• Ladakh MP Haneefa, BJP leader Gyalson welcome Ladakh elections; J&amp;K CM says ‘verdict against Centre’s false promises’ — Congress secured a major victory over the BJP in Ladakh's autonomous hill council elections, which regional leaders characterized as a protest vote against the Centre. (The Hindu - National)
+  🔗 https://www.thehindu.com/news/national/ladakh/ladakh-mp-haneefa-bjp-leader-gyalson-welcome-ladakh-elections-jk-cm-says-verdict-against-centres-false-promises/article71788315.ece
+• Authorities demolish 120-odd houses in M.P.’s Satna for airport expansion amid stone-pelting — Civic authorities in Satna, Madhya Pradesh, demolished around 120 houses for an airport expansion project amid local resistance. (The Hindu - National)
+  🔗 https://www.thehindu.com/news/national/madhya-pradesh/authorities-demolish-120-odd-houses-inmps-satnafor-airport-expansion-amid-stone-pelting/article71787994.ece
+• Delimitation vs Democracy: Part 1 — The passage of the Delimitation Bill has triggered nationwide political debate over the methods and balance of future parliamentary seat reallocation. (PeekTV (independent media, YouTube))
+  🔗 https://www.youtube.com/shorts/5_zB64dy_wE
+• Years of wait ends,  Panchna dam waters reach 35 villages — Irrigation and drinking water from the Panchna dam reached 35 long-deprived villages in Rajasthan following years of delays. (The Hindu - National)
+  🔗 https://www.thehindu.com/news/national/rajasthan/years-of-wait-ends-panchna-dam-waters-reach-35-villages/article71788062.ece
+
+🌍 WORLD NEWS
+• Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM — Gadi Eisenkot is negotiating coalition support in Israel ahead of a precarious confidence vote that could unseat Benjamin Netanyahu. (BBC World)
+  🔗 https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&amp;at_campaign=rss
+• Search for MH370 plane which vanished 12 years ago resumes as families cling to hope — The deep-sea search for Malaysia Airlines flight MH370 has officially resumed twelve years after the aircraft vanished. (BBC World)
+  🔗 https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&amp;at_campaign=rss
+• Trump administration diverts $300m TikTok settlement to DC projects — US lawmakers and watchdogs are challenging the administration's reallocation of a $300 million TikTok legal settlement toward Washington, D.C. projects. (Al Jazeera)
+  🔗 https://www.aljazeera.com/news/2026/12/7/trump-administration-diverts-300m-tiktok-settlement-to-dc-projects?traffic_source=rss
+• What is the new ‘Perijove’ COVID variant and where has it spread? — Health agencies have identified a rapidly spreading new COVID-19 variant, labeled 'Perijove', across 18 countries. (Al Jazeera)
+  🔗 https://www.aljazeera.com/news/2026/12/7/what-is-the-new-perijove-covid-variant-and-where-has-it-spread?traffic_source=rss
+
+🔥 ON-GOING EVENTS
+• Cockroach Janta Party to draft charter seeking action on youth unemployment - The Hindu — The Cockroach Janta Party is drafting a formal charter demanding policy interventions on youth unemployment. (Cockroach Janta Party protests (Google News search))
+  🔗 https://news.google.com/rss/articles/CBMi4wFBVV95cUxPQm9KTnh3OC1BWWc1bUVETmN3Wnk2Slo4ZGpnRk8yRC0wZ25Mc0RBRmQ1cVc3Ulc0NXNsUG9ITXMzNEFNeXYxRlBtcWZmVjdFNGF5T0RvamFVS3RNOVZldjN6ZWpwSzBxVExPOWx2UG1TclZSRnVWSGxIdFU2eXYxZE1GQjlSYUFPVTRYS1ZRSzFXLWQwUDA5QmdubGppQ2h6SV9GV05Sa3FkNWdOSWg5RXRfMVBsU21hVDBmcGZkWjc3aWwtOTVOS21EdG9sUVh4aWEzS2ZNZUdvZFh5bXFINWVfMNIB6gFBVV95cUxQY2hqcXpmTUpETTdidEJUMVYyNk4xMWJRVjdjT2RHNWROOWQ3WnNOcFRteW9qdjhyb3JsVkxmV0ZjMFVvX0trQWVZV0FXZ0RzRGhOd2pKNXpXOXFTZUZQUVBVeWhnQVpWUzFzQlF1YUFtY1F3ekIxdFhBUzVMbWFRMVVzV0g1TzRqRDloMjh3MjJNcXJhSXhrbHdJQVZ0WW94UkV1LUZkLW5kSlB5QzkyRWhicTJkUUJsbmFPeWl0RmZUY3RyQkxpeEN3TVFwdEs2VEdMRDI4NGFwMlJWbWZhaE50QmZxQlExMVE?oc=5
+• ‘Proud of you, brother’: Abhijeet Dipke praises Anish Gawande for quitting NCP (SP) | India News - Hindustan Times — NCP (SP) youth spokesperson Anish Gawande stepped down following backlash over his party's support for the Delimitation Bill. (Cockroach Janta Party protests (Google News search))
+  🔗 https://news.google.com/rss/articles/CBMihwJBVV95cUxONWRCcF9nUzU5SDBjYnJXLXRqQnluSV8xaS1HZmU4Sl91Zi1aTEtVUEVEeW1vS2hUTFEtejBrdHpaMk9sOWxRakNKZFl4enVGMjZDTmJ5UlI1MjhndFBtSFE0a0wxTENDaWItNXI2LVphQ2RfbC16RnJhTS1aeE5DUWxVRmN5enI0bG0xUVhOaUV2MGVGdXVWWFFIeEUxOXNOQlFYcmpKRXFnd184YUh0Z1N0RHA2azBiWmxQeng2WTVoWG9jcDhocnpiVmtmNjBxM2dRSXBBRWNJR0NGMEtMb0pzdDZZcWFHRzR2TUEyUFRGaGRMTU5MLUNUZ1djaGtFNEJnczRUa9IBjAJBVV95cUxPRnlfZ0JRNWtrbWZUVnZPVzVwbDF1TTdQNkE0bHl0NHZvNWR6bzVWV1ppdTJrbEFQTUZRbUpLN2lIVXozVWFIdFAzVWFQUDFPUW5RODg4VVItc3R4cEp0Q001blp2d0JJVEI3aHJsOFVUOWVETnAwcEpaZmxvVXJ6dFpPZXNtdnFrbkYtdVpzYlR0UmVMZHV2TFQ1VXoxYzEyRGVTaUxnRXd6bEFGV21WMHY2cDMtZmRRN21zTG1GWEZCQXoybFJORU1JZnRtN2NyWnBhX2QwY0NJbkpHekY2RWxvN3RncWV0U2lNRkIwOXp2LXl6dk16TzJfNU53RkdfSnA0aEhnZHJoeWxG?oc=5
+• 'Nobody is against women's reservation': CJP activist Saurav Das slams Delimitation Bill, alleges BJP will - The Economic Times — Activist Saurav Das voiced strong objections to the newly passed Delimitation Bill, warning of its impact on electoral representation. (Cockroach Janta Party protests (Google News search))
+  🔗 https://news.google.com/rss/articles/CBMilwJBVV95cUxOSjlOVmZqQ3ZUNmF3Q0cwWHMyWVBEZDJNcExfRHByTmtoLWtHekdTS3VpUHpZWWdxWEVZdkZaSDVlWDJEandfVFplaHVLRFdtR3ZyV0hIT3VNUTlGQ0lRck0xRVdNdFVnYndreGRyVEtuWTVEQ2ZzcXV4T09jOVlta0ZISHdiM3dmSGptZlVWSlJIeEhLQmdDUTA5UzBzMWRtak42V2ZvS2hMd3RnMFVYM2VrZ2dscTlqX0VaYU56bXprWjF4azRJNnQ0MVNYSFV5M2o5R2N1MlJHQmlRV245TmotSFBVaVM3VTQ5QTNOWk5vVUNWTlptU0FSWkY3YW5qY2FkQmRFNWFlNDhJYzhCaVJxOEUwbXfSAZwCQVVfeXFMUDRCMVF0amp1dXdjYjlkMG5KXy1tVDdtUE5qUEVpOFJTaXYzdjdza1lVQlZlX1BONTR0ZzV1VWE0ZVBkUWJMbEdwVDNLT05MMmNNUWhTc0dWSFBnVWg1ZjJmNE90d2FzOHhzUVlVUTNzTUpUc2tvY0Y1dDhRaUVodDZFWlF4VFRrVFJGY0dvQm9EdVNlOHRkcXZlMmRPbW9ERDlPN3ZVNElweTgwVndRQnZQdW5VemV6MzBuOEkxLWM0bGZVM1JIRGFYU1ZfcmlpRTYtdFA5OEJaQ2tiWVlNTTY1Nk92bmtLRVd5N3BiaFZIZnFGaTYyZGhBejZZSUo0MUxLcVZ3MDl3b2pJd19XWU1wSmw3SmFTZ0V1aHc?oc=5</content>
+  </entry>
   <entry>
     <id>urn:briefing:briefing-05-Dec-2026</id>
     <title>Daily Briefing — 05 Dec 2026</title>
