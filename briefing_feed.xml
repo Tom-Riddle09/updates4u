@@ -3,7 +3,66 @@
   <id>urn:briefing:personal-daily-briefing</id>
   <title>My Daily Briefing</title>
   <link rel="self" href="https://raw.githubusercontent.com/Tom-Riddle09/updates4u/main/briefing_feed.xml"/>
-  <updated>2026-12-07T20:56:34Z</updated>
+  <updated>2026-12-09T22:39:19Z</updated>
+  <entry>
+    <id>urn:briefing:briefing-09-Dec-2026</id>
+    <title>Daily Briefing — 09 Dec 2026</title>
+    <updated>2026-12-09T22:39:19.796309+00:00</updated>
+    <published>2026-12-09T22:39:19.796309+00:00</published>
+    <content type="text">📰 Daily Briefing — 09 Dec 2026
+
+💼 CAREER (Cybersecurity + Employed Individual)
+• 26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian — A 26-year-old privilege escalation vulnerability in glibc allows local attackers to gain root access on major Linux distributions including Ubuntu and Debian. (The Hacker News)
+  🔗 https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html
+• Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root — Security researchers chained four vulnerabilities in Google's gVisor sandbox to escape container isolation and obtain root privileges on the host system. (The Hacker News)
+  🔗 https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html
+• Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure — Microsoft's classic ASP.NET framework is facing active in-the-wild exploitation targeting a newly patched critical remote code execution flaw. (The Hacker News)
+  🔗 https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html
+• Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day — Microsoft patched over 1,300 security flaws across its software lineup while warning of an actively exploited Exchange zero-day. (Krebs on Security)
+  🔗 https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/
+
+💰 FINANCE (India + Global)
+• Govt to sell SAIL stake worth up to $462 million via OFS: Report — The Indian government announced plans to divest up to $462 million worth of equity in state-run Steel Authority of India via an offer for sale. (Economic Times Markets)
+  🔗 https://economictimes.indiatimes.com/markets/stocks/news/govt-to-sell-sail-stake-worth-up-to-462-million-via-ofs-report/articleshow/136596980.cms
+• Dollar Whipsawed as Fed Hikes, Signals More Tightening Is Ahead — The US Federal Reserve raised benchmark interest rates by 25 basis points and signaled that further policy tightening remains likely. (LiveMint Markets)
+  🔗 https://www.livemint.com/market/dollar-whipsawed-as-fed-hikes-signals-more-tightening-is-ahead-11796852769030.html
+• Bitcoin price reclaims $50,000 ahead of the US Fed meeting outcome; here's why — Bitcoin rebounded past the $50,000 threshold following an 8% rally amid easing selling pressure. (LiveMint Markets)
+  🔗 https://www.livemint.com/market/cryptocurrency/bitcoin-price-reclaims-50-000-ahead-of-the-us-fed-meeting-outcome-heres-why-11796842112140.html
+• Oil falls on larger-than-expected build in US crude stockpiles — Global crude oil prices declined after US inventory data revealed a larger-than-expected build in domestic crude stockpiles. (LiveMint Markets)
+  🔗 https://www.livemint.com/market/oil-falls-on-larger-than-expected-build-in-us-crude-stockpiles-11796842053832.html
+
+🇮🇳 INDIA NEWS
+• Maharashtra FDA suspends licences of 18 food establishments including Zepto, BigBasket — Maharashtra's Food and Drug Administration suspended operating licenses for 18 establishments, including facilities operated by Zepto and BigBasket, citing food safety violations. (The Hindu - National)
+  🔗 https://www.thehindu.com/news/cities/mumbai/maharashtra-fda-suspends-licences-of-18-food-establishments-including-zepto-bigbasket/article71796082.ece
+• Bengal police anti-corruption branch arrest top KMC official over bribery allegations — The West Bengal anti-corruption branch arrested a senior Kolkata Municipal Corporation official in connection with bribery allegations. (The Hindu - National)
+  🔗 https://www.thehindu.com/news/cities/kolkata/bengal-police-anti-corruption-branch-arrest-top-kmc-official-over-bribery-allegations/article71795750.ece
+• Maharashtra makes free pads, menstrual hygiene facilities mandatory in all schools — The Maharashtra government mandated the free provision of sanitary pads and menstrual hygiene facilities across all schools statewide. (The Hindu - National)
+  🔗 https://www.thehindu.com/news/national/maharashtra/maharashtra-makes-free-pads-menstrual-hygiene-facilities-mandatory-in-all-schools/article71796970.ece
+• Arrest For Vote? #PeekTV #News #TMC #Politics #BJP #Shorts — The Enforcement Directorate arrested Trinamool Congress Rajya Sabha MP Nadimul Haque in connection with a 60 crore rupee money laundering case. (PeekTV (independent media, YouTube))
+  🔗 https://www.youtube.com/shorts/OqffPkv-NMw
+
+🌍 WORLD NEWS
+• Iran in public shutdown over flu outbreak and gas shortages — Iran instituted a nationwide public shutdown driven by critical natural gas shortages and a severe flu outbreak. (BBC World)
+  🔗 https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&amp;at_campaign=rss
+• Germany's Merz heavily criticised as far-right AfD takes charge in eastern state — German political leaders faced backlash after the far-right Alternative for Germany secured governance control in the state of Saxony-Anhalt. (BBC World)
+  🔗 https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&amp;at_campaign=rss
+• US House passes stopgap funding bill as government shutdown looms — The US House of Representatives approved a stopgap funding bill to avert an impending federal government shutdown. (Al Jazeera)
+  🔗 https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms?traffic_source=rss
+• Nipah virus outbreak in India kills five, nearly 700 quarantined — A Nipah virus outbreak in India has caused five deaths and resulted in nearly 700 individuals being placed in quarantine. (Al Jazeera)
+  🔗 https://www.aljazeera.com/news/2026/12/9/nipah-virus-outbreak-kills-five-people-in-southern-india?traffic_source=rss
+
+🎬 VENTURE (AI &amp; Content Creation)
+• Motionmallow — Motionmallow launched an automated video editor that processes and completes video edits automatically for creators. (Product Hunt - AI category)
+  🔗 https://www.producthunt.com/products/motionmallow
+
+🔥 ON-GOING EVENTS
+• Examine representation for CBDT probe against CJP: Delhi HC to Centre - The Hindu — The Delhi High Court asked the central government to examine a representation requesting a tax probe into the Cockroach Janta Party. (Cockroach Janta Party protests (Google News search))
+  🔗 https://news.google.com/rss/articles/CBMixgFBVV95cUxNdU5NcFBNS3FXQTJuYnU0NFhlSW5yT0Q3eHRMczBzZUpvcXI4QVNTZEJqNmlzQkNZWnRRYWRMTEw2VHpwdUhIbUpNelRwei0zb2pFaUxqWVIzQ0JqWGxkSkpXamEzRUhMQ3dBOXRwRW5pMlFwQlRmVW1zeDJuUUIwRzBEUlVfRnBPUEs1OTdrdVNzMlkzbm16UkMySEtDMWtUTmZlNmFzUGYzWFlFR0E4d0dsOTh0STYzUnA0eW1PQzRiQ3dwM0HSAcwBQVVfeXFMUHVkZEVwa3hRRmluUGdYTTdQWHd4RFBJMjdxVHdSN3RodWdycTNVNnJRM0U5UEY5SEluWlN4Z054cG9PdU5YcHl3LUlHODU4OGo0aUZ4d1FId3JFeXdRSERIZHYzQksyZ3gwS3M1SkVFeFN4VC1pckVORWNzQktVMWxMcDlnRFhmNUFfU01BVXYxRjNkdlVZZDJFYVNzb2JMcFNSUDg1OWJxNlUwakxBd1I1Uzh1NDlfT0draUZjYnd1VkJwZ29oMy1NY1V2?oc=5
+• ‘Project 850’: Anish Gawande teams up with Cockroach Janta Party to mobilise youth across constituencies - Telegraph India — The Cockroach Janta Party launched an initiative called 'Project 850' to mobilize youth across constituencies amid ongoing delimitation concerns. (Cockroach Janta Party protests (Google News search))
+  🔗 https://news.google.com/rss/articles/CBMi5AFBVV95cUxNT0Rlb25FVXR0VTFkeDYwNTFWVkJDbVJMNFlkckJaUXBHWUIxOV9OYk92R2laUnBkUlUtY3FEVF8yR0J6ak1GQzB5RVo0Z1NENzdmN3A1SU5JZmkyVVlxUEJ6RUxZUDNNc2lScnd2OFQ2akRFUldjcm93T3gxQ25yQ1N0SFpBZ0JGYVU1V0VTOXJOZE5qdXlBMnh0aTNfV3NVaFlKLWNjNkhVWWZRR0lpQ0dIZElQYTI3SmtFTWllSVp3WGplM1hyZk5QM0k2MDdDZmE3N3pPWUdsWGVRLUF2ZnQ1T2LSAeoBQVVfeXFMTXJjSlNmTVFIVmFqb2FoQWVwRzVNdGY1akpDY3V2VHBLRjh2b2ZMaUhVanpXeDZhRm8xdEFjQUtJWDZEby1NS0MtMVl0eGdMUTVXbkFfa1g3X0VyUEdob2JYTkR6bVZNR3dxb0tNdllwREROSktsa0Z5M0pFQnZpMmlDelVPUHJubEFHQVJ1bWxidnl6T3Z3TmNhaGFOaUlXbGxGTk5vcFhjbTM5RXU0VjBRaDZXUUcyWUpDYUJ2NUt1YTNwWWlRWHhVbEZKQ0VucncyTDc4WC1oRExzMjhmUWpsMVNhU2ZENUhB?oc=5
+• Saurav Das CJP: Indian government has 'lost the plot' says 'cockroach' party leader after being barred from UK flight - BBC — Cockroach Janta Party leader Saurav Das was prevented by immigration officials from boarding a flight to the United Kingdom. (Cockroach Janta Party protests (Google News search))
+  🔗 https://news.google.com/rss/articles/CBMiW0FVX3lxTE1VNUtERkNONUJCS0FzdTgzcW1QQlJzX0lLQ0tqaEpOLTZ0WnRUaEl6TE9zQ2JKLWdjc2VtRjBnUWJtOG9QdmsyZ3hJcXRYMnNETVphVE9JWFB0bEk?oc=5</content>
+  </entry>
   <entry>
     <id>urn:briefing:briefing-07-Dec-2026</id>
     <title>Daily Briefing — 07 Dec 2026</title>
