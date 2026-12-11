@@ -3,7 +3,62 @@
   <id>urn:briefing:personal-daily-briefing</id>
   <title>My Daily Briefing</title>
   <link rel="self" href="https://raw.githubusercontent.com/Tom-Riddle09/updates4u/main/briefing_feed.xml"/>
-  <updated>2026-12-09T22:39:19Z</updated>
+  <updated>2026-12-11T00:25:52Z</updated>
+  <entry>
+    <id>urn:briefing:briefing-11-Dec-2026</id>
+    <title>Daily Briefing — 11 Dec 2026</title>
+    <updated>2026-12-11T00:25:52.108314+00:00</updated>
+    <published>2026-12-11T00:25:52.108314+00:00</published>
+    <content type="text">📰 Daily Briefing — 11 Dec 2026
+
+💼 CAREER (Cybersecurity + Employed Individual)
+• Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws — Unpatched vulnerabilities in the widely used Python library orjson allow attackers to execute arbitrary code and alter parsed data. (The Hacker News)
+  🔗 https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html
+• Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation — A critical authentication bypass flaw in Fortinet FortiManager and FortiAnalyzer is under active exploitation in the wild. (The Hacker News)
+  🔗 https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html
+• Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls — Palo Alto Networks warned that an improper signature validation vulnerability in PAN-OS software is being actively exploited. (The Hacker News)
+  🔗 https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html
+• Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace — Two Linux kernel TCP/IP vulnerabilities allow low-privilege local users to gain root privileges without requiring user namespaces. (The Hacker News)
+  🔗 https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html
+
+💰 FINANCE (India + Global)
+• S&amp;amp;P 500 tumbles over 2%, Dow drops 1,400 points in a near wipeout on Wall St: Stock Market Highlights — Major Wall Street indices suffered steep losses, with the Dow falling 1,400 points and the S&amp;P 500 dropping more than 2%. (Economic Times Markets)
+  🔗 https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-meta-adobe-tesla-nvidia-fed-rate-warsh-hike-treasury-yield-news-10th-december-2026/liveblog/136625923.cms
+• Gold Holds Decline as Stubborn US Inflation Fuels Rate-Hike Bets — Gold prices weakened as persistent US inflation reinforced expectations of continued Federal Reserve interest rate hikes. (LiveMint Markets)
+  🔗 https://www.livemint.com/market/gold-holds-decline-as-stubborn-us-inflation-fuels-rate-hike-bets-11796947129856.html
+• Higher rate expectations boost US dollar — The US dollar strengthened against major currencies driven by expectations of prolonged higher interest rates. (LiveMint Markets)
+  🔗 https://www.livemint.com/market/higher-rate-expectations-boost-us-dollar-11796936377872.html
+• Tata Sons writes to RBI promising to list within 180 days of getting shareholder nod — Tata Sons informed the RBI that it will list publicly within 180 days of securing shareholder approval to meet regulatory compliance. (Economic Times Markets)
+  🔗 https://economictimes.indiatimes.com/markets/stocks/news/tata-sons-writes-to-rbi-promising-to-list-within-180-days-of-getting-shareholder-nod/articleshow/136630300.cms
+
+🇮🇳 INDIA NEWS
+• India, Czech Republic elevate ties to strategic partnership, set five-year goal to triple bilateral trade — India and the Czech Republic elevated their ties to a strategic partnership with a five-year goal to triple bilateral trade. (The Hindu - National)
+  🔗 https://www.thehindu.com/news/national/india-czech-republic-elevate-ties-to-strategic-partnership-set-five-year-goal-to-triple-bilateral-trade/article71802506.ece
+• Karnataka legislature Winter Session: New pahani to include farmers’ photographs, complete land details — Karnataka has upgraded its land records system to incorporate farmers' photographs, survey maps, and encumbrance certificates into official RTC documents. (The Hindu - National)
+  🔗 https://www.thehindu.com/news/national/karnataka/karnataka-legislature-winter-session-new-pahani-to-include-farmers-photographs-complete-land-details/article71800319.ece
+• Withdraw PSOs from politicians without posts, give them to judicial officers: Allahabad HC to U.P. govt — The Allahabad High Court directed the Uttar Pradesh government to withdraw personal security officers from politicians without official posts and reallocate them to judicial officers. (The Hindu - National)
+  🔗 https://www.thehindu.com/news/national/uttar-pradesh/withdraw-psos-from-politicians-without-posts-give-them-to-judicial-officers-allahabad-hc-to-up-govt/article71799948.ece
+• Haryana Police brings back 17 criminals through deportation, extradition in 2026 — Haryana Police's Special Task Force facilitated the extradition and deportation of 17 wanted criminals in 2026. (The Hindu - National)
+  🔗 https://www.thehindu.com/news/national/haryana/haryana-police-brings-back-17-criminals-through-deportation-extradition-in-2026/article71800470.ece
+
+🌍 WORLD NEWS
+• Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote — Gadi Eisenkot was sworn in as Israel's prime minister after a confidence vote ended Benjamin Netanyahu's tenure. (BBC World)
+  🔗 https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&amp;at_campaign=rss
+• Ukrainian strike on Russian city of Taganrog kills 14, authorities say — A Ukrainian strike on the Russian port city of Taganrog killed 14 people and left several missing. (BBC World)
+  🔗 https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&amp;at_campaign=rss
+• Canada has been quietly building its first ever foreign spy service, Carney says — Canada announced it has begun establishing its first dedicated foreign intelligence service. (BBC World)
+  🔗 https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&amp;at_campaign=rss
+• AI firms want Australia to change copyright laws - artists are crying foul — Artificial intelligence companies are lobbying Australia to amend copyright laws to allow content scraping, drawing strong protests from artists. (BBC World)
+  🔗 https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&amp;at_campaign=rss
+
+🔥 ON-GOING EVENTS
+• 'Why target only these organisations?' HC questions PIL against CJP, AISA funding - The Times of India — The Delhi High Court questioned the selective targeting of organisations in a PIL demanding a probe into the funding of the Cockroach Janta Party and AISA. (Cockroach Janta Party protests (Google News search))
+  🔗 https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZWZyanpGUE1yZk9TblpNcFBibFNyWEtUampEZHhZVERIckw2MDc1YVVTVmY0RzJlQ25rNHcwMWxNWTJzckpsWG1iN2FZNlJiYmN3ZEFsZjRheVdiODAyQWpWSVA5YVFZRExoTV9YbGdUYnVENTRiTVMzMHdXcTJiQUd4Tm9vN1E3VEc3TDlvRGl3VE5oaWRjTkZzbk5fUGM3VFJTbEZwMUsxNGQ3aUZHZ0NoaXVkS3ZmdURYc211cGlRZWRXWnBKUFU1LVdLeDBDVjlIYk16R0ZJZDRXbEHSAeMBQVVfeXFMTW9lMTI3VDNJSlVTLXpCelAzZFp1ajRBWjNQbHI2aVllRlZaOGIyYkY0ZXotQXc5WGs1Wlh1UUhiSFBJdFowcUEzZHF0dTdDUXNfc0gxRHk3TXkyVEhlU2ptTkdneUc0ZDFvSVlsZVZ3eHFFV2lTcDlqcG5qeU52X2lDaHBnWTUxck5ZcDRnTnRwNmNVNnFuN2xDUjk4V0NabmpZeUkzZ19NS3J3aGgzVURLdjg0Q1l5UTFfRDB5bWJ0b1Y1dHNUTVZndFdEODdBS0ctTzBPbG9lRzQxS204UnFnems?oc=5
+• Delhi HC seeks FIR details from Centre in plea by CJP's Saurav Das over LoC, UK travel ban - The New Indian Express — The Delhi High Court directed the Centre to provide FIR details regarding a travel ban imposed on CJP activist Saurav Das. (Cockroach Janta Party protests (Google News search))
+  🔗 https://news.google.com/rss/articles/CBMi3wFBVV95cUxNenozNU9LSjEwN1lBWlRmVFpuYmxyRzFOeWtGNHlQUHlQZWMwbjI4eUtaeUtFY1MxY19tM2N0Uk1PWmNndE11Z3FaUkVwYWZjMWo2b21pNGFJUlRsWEtoTFZuUFREdEswWnJKSmFuSEEybEV6LXUyRFFUY2JsWUl1cFpSLVpPa3NWRXZhVUY4ZTUxdGJDcmJPVWtvS0E3dUJleWdXNHNJQ2ZMM0x2WTh6elVLbWRKNmRpVDEwT1ZuYVloU3NpZmN5Q2FmZVB2UWRrYV9EVGhRSENzazR6aEdJ0gHsAUFVX3lxTE10Y2k1d3BfUTB5dkx1dVMxZkhMMl92bjZSZmczZGl4Ty0xcXYzbEhpTldGZTlKTDgxUFItdjVBdWE0QnZnb0pRZ0hYc21pb1NKU0p1VzVyaHJfd1NvSGhLV0VwRmpfc0ljSmtOUmw3NURRa25NU1JMWmItRWJla1pDLVNwLU8zTlBEVnB2RHZzRVpZaTVleE1hdUlMcGxTY09obUQ5dWxnUHptM2c3R2VLNEgzb09ndVBESGNkbVJWZ0EyaVZFNkdJVXJlMGZ6OFFYWl9pNFNZU2VCZFBKWldaTmpETWQ0aGxZbWlH?oc=5
+• Former NCP (SP) spokesperson Anish Gawande joins Cockroach Janta Party - Deccan Herald — Former NCP spokesperson Anish Gawande has formally joined the Cockroach Janta Party. (Cockroach Janta Party protests (Google News search))
+  🔗 https://news.google.com/rss/articles/CBMisAFBVV95cUxQMGk0Rm5lTUpXQUFTZGN6VjNkVFgtWHRNYWxqLThWYjdOS21hUkJweGcxemFqZm53SjFiLTcyVTRIdXNadmR5d09NT0QwTlRHeTY2UjhhT2VoRzJ2NXZqWnV3bGU3RDE3XzFwOFFTeGwtaDk2Z0YzUkx3OElnOWd6c19xMnlOWWtMM1duWHh5Q0hBVllPNC1wOWVoRlV5RENaZFpRYWJ0RGtVRFB6SUktYw?oc=5</content>
+  </entry>
   <entry>
     <id>urn:briefing:briefing-09-Dec-2026</id>
     <title>Daily Briefing — 09 Dec 2026</title>
