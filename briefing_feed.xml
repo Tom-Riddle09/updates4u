@@ -3,7 +3,56 @@
   <id>urn:briefing:personal-daily-briefing</id>
   <title>My Daily Briefing</title>
   <link rel="self" href="https://raw.githubusercontent.com/Tom-Riddle09/updates4u/main/briefing_feed.xml"/>
-  <updated>2026-12-11T00:25:52Z</updated>
+  <updated>2026-12-12T00:40:06Z</updated>
+  <entry>
+    <id>urn:briefing:briefing-12-Dec-2026</id>
+    <title>Daily Briefing — 12 Dec 2026</title>
+    <updated>2026-12-12T00:40:06.403783+00:00</updated>
+    <published>2026-12-12T00:40:06.403783+00:00</published>
+    <content type="text">📰 Daily Briefing — 12 Dec 2026
+
+💼 CAREER (Cybersecurity + Employed Individual)
+• Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data — Threat actors are actively exploiting a critical vulnerability in the Vite frontend build tool to deploy the Havoc command-and-control framework using shellcode hidden in battery data. (The Hacker News)
+  🔗 https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html
+• Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers — Hackers have begun scanning for and targeting a high-severity Microsoft HTTP.sys vulnerability across thousands of servers. (The Hacker News)
+  🔗 https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html
+• GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories — GitHub confirmed that a supply chain breach compromising roughly 4,300 internal repositories exposed proprietary enterprise customer data. (The Hacker News)
+  🔗 https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html
+• SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit — A Microsoft SharePoint Server zero-day was exploited by suspected state-sponsored hackers months before being patched, alongside separate bootkit attacks on Citrix NetScaler devices. (The Hacker News)
+  🔗 https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html
+
+💰 FINANCE (India + Global)
+• Four takeaways from all-night stock market’s first week — Major U.S. exchanges concluded their first week of overnight stock trading with average daily turnover reaching $8.2 billion. (Economic Times Markets)
+  🔗 https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/four-takeaways-from-all-night-stock-markets-first-week/articleshow/136665286.cms
+• India bonds notch first weekly gain in three as oil, US yields slide — Indian government bonds recorded their first weekly gain in three weeks, supported by sliding crude oil prices and lower U.S. Treasury yields. (Economic Times Markets)
+  🔗 https://economictimes.indiatimes.com/markets/bonds/india-bonds-notch-first-weekly-gain-in-three-as-oil-us-yields-slide/articleshow/136654962.cms
+• SpiceJet trading suspension puts 4 lakh shareholders in a fix. What happens next? — The BSE suspended trading in SpiceJet shares, leaving over 4.3 lakh retail shareholders unable to transact their holdings on regular exchange channels. (Economic Times Markets)
+  🔗 https://economictimes.indiatimes.com/markets/stocks/news/spicejet-trading-suspension-puts-4-lakh-shareholders-in-a-fix-what-happens-next/slideshow/136654508.cms
+• SEC to Overhaul Short Seller, Securities Lending Reporting — The U.S. SEC proposed overhauling reporting rules for short sellers and securities lending to reduce regulatory burdens. (LiveMint Markets)
+  🔗 https://www.livemint.com/market/sec-to-overhaul-short-seller-securities-lending-reporting-11797030926459.html
+
+🇮🇳 INDIA NEWS
+• PM Modi arrives in Canada to further strengthen bilateral partnership across multiple areas — Prime Minister Narendra Modi arrived in Canada to conduct bilateral talks aimed at strengthening strategic and economic cooperation. (The Hindu - National)
+  🔗 https://www.thehindu.com/news/national/pm-mod-in-canada-bilateral-partnership-across-multiple-areas/article71805930.ece
+• Mumbai school transport operators threaten December 18 strike; 2,000 vehicles likely to be affected — School bus and van operators in Mumbai have threatened a strike on December 18 over vehicle age limits and mandatory safety equipment rules. (The Hindu - National)
+  🔗 https://www.thehindu.com/news/cities/mumbai/mumbai-school-transport-operators-threaten-december-18-strike-2000-vehicles-likely-to-be-affected/article71803574.ece
+• Majhi calls for Odisha to become a $500-billion economy by 2036 — Odisha Chief Minister Mohan Charan Majhi unveiled a policy roadmap targeting a $500-billion state economy by 2036. (The Hindu - National)
+  🔗 https://www.thehindu.com/news/national/odisha/majhi-calls-for-odisha-to-become-a-500-billion-economy-by-2036/article71804867.ece
+
+🌍 WORLD NEWS
+• Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine — Russian strikes killed at least 29 people across Ukraine, including attacks hitting passenger buses and an explosion targeting military officials in Kyiv. (BBC World)
+  🔗 https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&amp;at_campaign=rss
+• Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires — Ukrainian and Russian leaders signaled preliminary openness to Trump-backed holiday ceasefire proposals. (BBC World)
+  🔗 https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&amp;at_campaign=rss
+• Harry, Meghan and ex-PMs' passports appear to have been exposed in breach — A security researcher revealed systemic flaws across six national immigration databases that exposed millions of passport and visa records. (BBC World)
+  🔗 https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&amp;at_campaign=rss
+• Cyclone lashes Maldives after triggering floods in Sri Lanka — The Maldives declared a national disaster as Cyclone Kaani brought severe weather and flooding across the region. (BBC World)
+  🔗 https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&amp;at_campaign=rss
+
+🔥 ON-GOING EVENTS
+• Why are you targeting just them? Delhi High Court refuses to order probe into CJP and AISA's funding - Bar and Bench — The Delhi High Court refused to order a probe into the funding of the Cockroach Janta Party and AISA, questioning why specific political and student groups were being selectively targeted. (Cockroach Janta Party protests (Google News search))
+  🔗 https://news.google.com/rss/articles/CBMiywFBVV95cUxNYWc4MGl4OHhMc25OMjNIRHMyWGtRc0UwcU1fX21HSXpkQktWbXdTLUUxZ2xKdFAyWV9fSE5lQ2ZjOVN1LTJNODZrbjU1R2pFT1E0MnQxVEhoeWRwMEc3WHFYcXdIYXBtc2ZsZU85Z1FkQm9vaEZQX2wtSEJ6Y3BYRVhwWEZZa1NveDhGa2lhTUJfdlhaRlk0RTlTZ3Vsa2ZIRkxCUFJxSDJMaXB6VUhwMFJfS2R1QVpRVHhKWVZvOHRJcXpMYVlxaUdCY9IB2AFBVV95cUxPYnNaS2FZck1KakJHZkd1NVpoLXJCTU9OZXhzb25hb0RVZEJ4RFptRmZsZmRUR0xlYi10X0llTi1ibUJQMF9xckhzQmRZQWFJQjN6dnRmUkV2Z1Nma2RTaFdtMU05MWNNdWphZEw2MEt4TlRoM1cxYlUzbXhsQ00zWXU0WkFjY2tqMHhuQS1SU3pRTmZVWFd6UUFOSm1WbEZWXzZnajRCZ3BxMWhibUVRa3dTbUJuVzlTQkVBb2pSSVBOX2RhbWxTaUdoeTkybVV1SlUwTE9OZzc?oc=5</content>
+  </entry>
   <entry>
     <id>urn:briefing:briefing-11-Dec-2026</id>
     <title>Daily Briefing — 11 Dec 2026</title>
