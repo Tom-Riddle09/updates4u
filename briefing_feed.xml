@@ -3,7 +3,54 @@
   <id>urn:briefing:personal-daily-briefing</id>
   <title>My Daily Briefing</title>
   <link rel="self" href="https://raw.githubusercontent.com/Tom-Riddle09/updates4u/main/briefing_feed.xml"/>
-  <updated>2026-12-13T22:58:18Z</updated>
+  <updated>2026-12-15T03:55:23Z</updated>
+  <entry>
+    <id>urn:briefing:briefing-15-Dec-2026</id>
+    <title>Daily Briefing — 15 Dec 2026</title>
+    <updated>2026-12-15T03:55:23.143118+00:00</updated>
+    <published>2026-12-15T03:55:23.143118+00:00</published>
+    <content type="text">📰 Daily Briefing — 15 Dec 2026
+
+💼 CAREER (Cybersecurity + Employed Individual)
+• Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication — A Microsoft 365 flaw allowed attackers to bypass email authentication mechanisms and impersonate over 100 trusted global brands. (The Hacker News)
+  🔗 https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html
+• Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown — An international law enforcement operation took down the infrastructure of the Akira ransomware gang, seizing more than 300 servers and domains. (The Hacker News)
+  🔗 https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html
+• Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS — Attackers compromised the official Python package for the Zotero Model Context Protocol server to deliver malware targeting Windows and macOS systems. (The Hacker News)
+  🔗 https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html
+• Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers — Etherscan disclosed that attackers breached several servers by exploiting two recently revealed vulnerabilities in Microsoft ASP.NET and IIS. (The Hacker News)
+  🔗 https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html
+
+💰 FINANCE (India + Global)
+• Oil slips on surplus concerns, even as Saudi Arabia cuts output — Global oil prices declined as forecasts of a 2027 supply surplus outweighed production cuts by Saudi Arabia. (Economic Times Markets)
+  🔗 https://economictimes.indiatimes.com/markets/commodities/news/oil-slips-on-surplus-concerns-even-as-saudi-arabia-cuts-output/articleshow/136744395.cms
+• Dollar at one-year high; pressure ahead from central bank rate moves — The US dollar hovered near a one-year high as global markets awaited key economic data and central bank interest rate decisions. (Economic Times Markets)
+  🔗 https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-at-one-year-high-pressure-ahead-from-central-bank-rate-moves/articleshow/136744381.cms
+• Gold muted as rate-hike bets weigh; US inflation report in focus — Gold prices remained subdued amid market expectations of continued US interest rate hikes ahead of producer price data. (Economic Times Markets)
+  🔗 https://economictimes.indiatimes.com/markets/commodities/news/gold-muted-as-rate-hike-bets-weigh-us-inflation-report-in-focus/articleshow/136744316.cms
+• India-US trade deal: 17% tariff on Indian exports — Big boost for Sensex, Nifty? Experts decode — The India-US trade agreement established a 17% tariff on eligible Indian exports, offering tariff clarity for Indian manufacturers. (LiveMint Markets)
+  🔗 https://www.livemint.com/market/stock-market-news/indiaus-trade-deal-17-tariff-on-indian-exports-big-boost-for-sensex-nifty-50-experts-decode-11797300270327.html
+
+🇮🇳 INDIA NEWS
+• India-U.S. trade deal: High on intent, opaque in content, heavily in favour of U.S. on extent, says Congress — India and the United States announced the substantial conclusion of phase-one negotiations for a bilateral trade pact targeting $500 billion in trade by 2030. (The Hindu - National)
+  🔗 https://www.thehindu.com/news/national/congress-reaction-india-us-trade-deal-pm-modi-donald-trump/article71816449.ece
+• India and Canada move from bickering to cooperation on security issues — India and Canada agreed to reset diplomatic ties by launching a Joint Security Task Force focused on security challenges and migration. (The Hindu - National)
+  🔗 https://www.thehindu.com/news/national/india-and-canada-move-from-bickering-to-cooperation-on-security-issues/article71815120.ece
+• With promise to uphold principles of ‘secularism’, Rajasthan passes UCC Bill — The Rajasthan Assembly passed the Uniform Civil Code Bill, pledging to enforce standardized civil laws across the state. (Indian Express - India)
+  🔗 https://indianexpress.com/article/india/rajasthan-assembly-uniform-civil-code-bill-passed-bjp-bhajan-lal-sharma-11005799/
+• Indigo Airlines Resumes Operations — IndiGo resumed domestic flight operations after a global Microsoft Azure cloud outage led to the cancellation of 282 flights. (PeekTV (independent media, YouTube))
+  🔗 https://www.youtube.com/shorts/tsSEZsRGS7c
+
+🌍 WORLD NEWS
+• Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now' — Russian President Vladimir Putin addressed the G20 via video link, rejecting characterizations of the Ukraine conflict as an invasion. (BBC World)
+  🔗 https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&amp;at_campaign=rss
+• Israel's new cabinet approves inquiry into 7 October 2023 attack — Israel's cabinet formally approved an official government inquiry into the security and intelligence failures surrounding the October 7, 2023 attack. (BBC World)
+  🔗 https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&amp;at_campaign=rss
+• Russia confirms Christmas and New Year ceasefires in Ukraine — Russia announced Christmas and New Year ceasefires in Ukraine that would provide a total of six days of pauses in fighting. (BBC World)
+  🔗 https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&amp;at_campaign=rss
+• China earthquake kills 61 as rescuers search for survivors in freezing weather — An earthquake in China's Gansu province killed at least 61 people, triggering urgent search and rescue efforts in freezing conditions. (BBC World)
+  🔗 https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&amp;at_campaign=rss</content>
+  </entry>
   <entry>
     <id>urn:briefing:briefing-13-Dec-2026</id>
     <title>Daily Briefing — 13 Dec 2026</title>
