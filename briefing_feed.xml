@@ -3,63 +3,63 @@
   <id>urn:briefing:personal-daily-briefing</id>
   <title>My Daily Briefing</title>
   <link rel="self" href="https://raw.githubusercontent.com/Tom-Riddle09/updates4u/main/briefing_feed.xml"/>
-  <updated>2026-12-16T03:03:22Z</updated>
+  <updated>2026-12-16T18:12:39Z</updated>
   <entry>
     <id>urn:briefing:briefing-16-Dec-2026</id>
     <title>Daily Briefing — 16 Dec 2026</title>
-    <updated>2026-12-16T03:03:22.885475+00:00</updated>
-    <published>2026-12-16T03:03:22.885475+00:00</published>
+    <updated>2026-12-16T18:12:39.164149+00:00</updated>
+    <published>2026-12-16T18:12:39.164149+00:00</published>
     <content type="text">📰 Daily Briefing — 16 Dec 2026
 
 💼 CAREER (Cybersecurity + Employed Individual)
-• Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs — A supply chain attack on the Bex repository compromised continuous integration scripts to leak production secrets via public GitHub Actions logs. (The Hacker News)
-  🔗 https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html
-• 2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027 — Emerging threat data indicates adversary-in-the-middle phishing kits like EvilTokens and Forg365, alongside malware loaders, are increasingly critical vectors for SOC detection and triage. (The Hacker News)
-  🔗 https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html
-• Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack — Threat actors are actively leveraging an automated agent to exploit a critical authentication bypass vulnerability in Citrix NetScaler and exfiltrate system configurations. (The Hacker News)
-  🔗 https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html
-• Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers — A self-propagating worm dubbed NemesIIS is actively exploiting a critical remote code execution flaw in Microsoft ASP.NET to compromise IIS servers. (The Hacker News)
-  🔗 https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html
+• Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens — Attackers compromised the continuous integration systems of the Julia programming language, stealing AWS access keys and PyPI publishing tokens. (The Hacker News)
+  🔗 https://thehackernews.com/2026/12/hackers-breach-julia-programming.html
+• Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key — Threat actors compromised two Redis engineers' GitHub accounts to inject malicious secret-scraping workflows targeting Linux package-signing keys. (The Hacker News)
+  🔗 https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html
+• GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images — GitLab issued security patches for a critical remote code execution vulnerability in Image::ExifTool affecting its Community and Enterprise editions. (The Hacker News)
+  🔗 https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html
+• Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts — Hackers are actively exploiting a maximum-severity CVSS 10.0 authentication bypass vulnerability in SAP NetWeaver AS ABAP systems. (The Hacker News)
+  🔗 https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html
 
 💰 FINANCE (India + Global)
-• Dollar holds ground as traders brace for more rate rises — The US dollar remained elevated as persistent inflation data increased market expectations of a Federal Reserve interest rate hike in January. (Economic Times Markets)
-  🔗 https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-holds-ground-as-traders-brace-for-more-rate-rises/articleshow/136775599.cms
-• JP Morgan, Jefferies cut S&amp;amp;P 500 targets as AI risks and Fed uncertainty cloud outlook — J.P. Morgan and Jefferies lowered their year-end S&amp;P 500 targets, citing valuation pressures, Fed uncertainty, and return-on-investment risks in artificial intelligence. (Economic Times Markets)
-  🔗 https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/j-p-morgan-jefferies-cut-sp-500-targets-as-ai-risks-and-fed-uncertainty-cloud-outlook/articleshow/136767535.cms
-• US markets today: Why did Dow Jones fall 800 points and turn negative for 2026? Explained in 3 factors — The Dow Jones dropped over 780 points to wipe out its annual gains amid concerns over persistent inflation and the interest rate path. (LiveMint Markets)
-  🔗 https://www.livemint.com/market/stock-market-news/us-markets-today-why-dow-jones-fell-800-points-turned-negative-for-2026-explained-with-three-factors-11797387057749.html
-• Deals designed to evade minority votes? Sebi is watching — SEBI announced heightened scrutiny on corporate mergers structured to circumvent minority shareholder voting requirements. (LiveMint Markets)
-  🔗 https://www.livemint.com/market/stock-market-news/sebi-chairman-tuhin-kanta-pandey-interview-tata-steel-apl-apollo-deal-11797248216669.html
+• India swaps fiscal 2028-maturity bonds with central bank for longer-dated securities — The Indian government completed a 1.25 trillion rupee bond switch with the Reserve Bank of India to extend near-term maturities into longer-dated securities. (Economic Times Markets)
+  🔗 https://economictimes.indiatimes.com/markets/bonds/india-swaps-fiscal-2028-maturity-bonds-with-central-bank-for-longer-dated-securities/articleshow/136792627.cms
+• S&amp;amp;P 500, Nasdaq rise as chip stocks rebound, Micron jumps 6% on Apple deal — U.S. stock indices rose as semiconductor shares rallied following major supply deals and easing chip export concerns. (Economic Times Markets)
+  🔗 https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-open-higher-open-as-ai-sector-recovers/articleshow/136795417.cms
+• Will Nifty hit 29,500 level in 2027? Jefferies sees Indian stocks outperforming emerging markets - Know full details — Jefferies projected Indian equities to outperform emerging markets, forecasting the Nifty index could reach 29,500 by 2027 on sustained foreign inflows. (LiveMint Markets)
+  🔗 https://www.livemint.com/market/stock-market-news/will-nifty-hit-29-500-level-in-2027-jefferies-sees-indian-stocks-outperforming-emerging-markets-know-full-details-11797428815381.html
+• HSBC takes $8.5 billion equity hit in change to how it values BoCom stake — HSBC will reduce its reported equity by $8.5 billion after shifting to a market-value accounting method for its stake in China's Bank of Communications. (Economic Times Markets)
+  🔗 https://economictimes.indiatimes.com/markets/us-stocks/news/hsbc-takes-8-5-billion-equity-hit-in-change-to-how-it-values-bocom-stake/articleshow/136792573.cms
 
 🇮🇳 INDIA NEWS
-• PM Modi leaves for Brussels after concluding U.S. visit — Prime Minister Modi traveled to Brussels to sign a landmark free trade agreement with the European Union following his visit to the United States. (The Hindu - National)
-  🔗 https://www.thehindu.com/news/national/pm-modi-leaves-for-brussels-after-concluding-us-visit/article71820797.ece
-• Bengal mine explosion LIVE updates: Seven bodies recovered, officials say; Army, Australian teams to join rescue operations — An explosion at a coal mine in West Bengal killed at least seven workers, triggering an emergency rescue effort involving specialized military teams. (The Hindu - National)
-  🔗 https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-death-toll-live-updates-december-16-2026/article71820747.ece
-• Trade unions demand strict action against guilty in Asansol mine blast issue — Trade unions demanded strict safety enforcement and accountability from authorities following the fatal Asansol mine explosion. (The Hindu - National)
-  🔗 https://www.thehindu.com/news/national/west-bengal/trade-unions-demand-strict-action-against-guilty-in-asansol-mine-blast-issue/article71819467.ece
-• India-Canada Trade Deal Explained #PeekTV #News #India #Canada #Geopolitics #Trade #Economy #Shorts — India and Canada advanced negotiations on a Comprehensive Economic Partnership Agreement aimed at reopening bilateral market access. (PeekTV (independent media, YouTube))
-  🔗 https://www.youtube.com/shorts/jy8f0-OGGew
+• ‘A historic turning point’ in India-EU relations, says Modi as FTA is signed — India and the European Union signed a comprehensive Free Trade Agreement providing phased tariff cuts on over 90% of bilateral goods and access to the Horizon Europe research program. (The Hindu - National)
+  🔗 https://www.thehindu.com/news/national/a-historic-turning-point-in-india-eu-relations-says-modi-as-fta-is-signed/article71824303.ece
+• Supreme Court asks why BNS does not cover rape of men by men — The Supreme Court issued notice to the Centre on a plea challenging the lack of gender-neutral provisions in the Bharatiya Nyaya Sanhita concerning sexual offences against men. (The Hindu - National)
+  🔗 https://www.thehindu.com/news/national/supreme-court-asks-why-bns-does-not-cover-male-on-male-rape/article71822077.ece
+• EPFO launches special drive to recover PF dues from defaulters — The Employees' Provident Fund Organisation initiated a nationwide special compliance drive to recover unpaid provident fund dues from defaulting establishments. (The Hindu - National)
+  🔗 https://www.thehindu.com/news/national/andhra-pradesh/epfo-launches-special-drive-to-recover-pf-dues-from-defaulters/article71824296.ece
+• PMO reviews rescue, relief operations in Asansol’s coal mine blast — The Prime Minister's Office reviewed ongoing rescue operations following a fatal underground coal mine explosion in West Bengal's Asansol. (The Hindu - National)
+  🔗 https://www.thehindu.com/news/national/west-bengal/pmo-reviews-rescue-relief-operations-in-asansols-coal-mine-blast/article71824153.ece
 
 🌍 WORLD NEWS
-• Trump closes G20 summit by defending relationship with Putin — The G20 summit concluded with public divisions between the United States and European allies concerning diplomatic approaches to Russia. (BBC World)
-  🔗 https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&amp;at_campaign=rss
-• Russia and Ukraine begin largest prisoner exchange of the war — Russia and Ukraine initiated their largest prisoner-of-war exchange of the conflict following negotiations held in Belarus. (BBC World)
-  🔗 https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&amp;at_campaign=rss
-• Deadly Russian air strikes hit Kyiv amid prisoner exchange — Russian airstrikes killed at least 12 people in Kyiv amid the ongoing prisoner swap negotiations. (Al Jazeera)
-  🔗 https://www.aljazeera.com/video/newsfeed/2026/12/16/deadly-russian-air-strikes-hit-kyiv-amid-prisoner-exchange?traffic_source=rss
-• Iraqi PM al-Zaidi orders three Kataib Hezbollah-linked brigades to disband — The Iraqi Prime Minister ordered three paramilitary brigades linked to Kataib Hezbollah to immediately disband and integrate into state security structures. (Al Jazeera)
-  🔗 https://www.aljazeera.com/news/2026/12/16/iraqi-pm-al-zaidi-orders-three-kataib-hezbollah-linked-brigades-to-disband?traffic_source=rss
+• US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap — Russia and Ukraine concluded their largest prisoner-of-war exchange since the conflict began, swapping over 2,000 detainees in Belarus. (BBC World)
+  🔗 https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&amp;at_campaign=rss
+• Two UN peacekeepers killed by Israeli artillery in southern Syria, Guterres says — Two UN peacekeepers in southern Syria were killed by Israeli artillery fire that struck a UN installation. (BBC World)
+  🔗 https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&amp;at_campaign=rss
+• US states seek moratorium on AI development without safeguards — Four U.S. states filed a lawsuit seeking a temporary moratorium on advanced AI deployment until formal regulatory safeguards are established. (Al Jazeera)
+  🔗 https://www.aljazeera.com/news/2026/12/16/us-states-seek-moratorium-on-ai-development-without-safeguards?traffic_source=rss
+• Cuba says it is releasing more than 700 prisoners ahead of Christmas — The Cuban government announced the release of more than 700 prisoners, including several political detainees, ahead of Christmas. (BBC World)
+  🔗 https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&amp;at_campaign=rss
 
 🎬 VENTURE (AI &amp; Content Creation)
-• Agent Max by Animaker — Animaker launched Agent Max, an AI-powered agent designed to automate end-to-end studio animation and video production. (Product Hunt - AI category)
-  🔗 https://www.producthunt.com/products/animaker
+• Google Lyria 4 — Google launched Lyria 4, an AI music generation tool that lets creators construct, edit, and remix tracks using distinct stem controls. (Product Hunt - AI category)
+  🔗 https://www.producthunt.com/products/google
 
 🔥 ON-GOING EVENTS
-• Mumbai Police summon CJP leader Dipke over protest; he accuses govt of neglecting drought-hit farmers - Vartha Bharati — Mumbai Police summoned Cockroach Janta Party leader Abhijeet Dipke over ongoing demonstrations highlighting drought-affected farmers. (Cockroach Janta Party protests (Google News search))
-  🔗 https://news.google.com/rss/articles/CBMi4AFBVV95cUxNTkg4ZW5VdkVuSGhCUlVTYi1XQ29PeXNFWjZqbDRQalV1Slh4SmFzSWVtWUJ3VFRIcmVid2x6SncyWVlBVkVPS085RDktdnlUOVNFQW5kNEdBdmR6V0RqT2ZCOV9jaW5oRG5Obml1YmZIdThjTEJmYWZoUTlaSGlzYnRGdzRuQnYwZ0gxdWdSa0FpT2g3VFlPdDM0YXhqZ1MwcU1JR0oxbVVsbllXTHk4Ni1HcXZpejRiQ1pVSnRyZ2FmY1NWRThydzBPMlJUOWZsUFV2S0NJVVZxTGw2TWhId9IB5gFBVV95cUxPUGdkN1hqVDB5SWstT1hIeGlTX2NOcllwTGhIdjFtM0NWNl9PZ0NMRFBUOWlFOGgzMlcxalN0OHc5UVV0d1ZnZWVPeHhsTm94N0ZuSFExbXRxNlVNQVdJSHFmZHNfV19VckNFVkJ1V0pTT0hnOG5ZT2k4TjZUU0xlUG5XTktlVjVfZVcyUXdaY0RIOVFxN19uT3ItVHhvZlVyYndEUHRXb3ViZmo3bG5qdUVoV1RFVzRLdm5NSVg4NUx1bTBrdnVGNmZDTnBnNHdCS1NNLTRGMmFmOW1QV0VTN1hhVmpSdw?oc=5
-• Delhi High Court Asks Centre To Decide Plea Seeking Probe Into Funding Of Cockroach Janta Party &amp; AISA;... - Live Law — The Delhi High Court disposed of a PIL by directing the central government to decide on a plea seeking an investigation into the funding of CJP and AISA. (Cockroach Janta Party protests (Google News search))
-  🔗 https://news.google.com/rss/articles/CBMi0wFBVV95cUxNanYzVFJfN3h6Ql9nRWRNTGtQMG1QbFZ4bHVJaW9zYUszWXdoVHkyVHBUeG9SMWJlY29tdlZXV0k4djJmdFZJUHhJQWFkR0d6T1NLb1JYYXhwdlBXaVlXUldxYUt2WmdWdE5vNkFMY2J4MlRTdEpvNlNjWHBZaHp1TkNxN1dQYjVqSldMT1N5M1R0eEdzajNFMzhlUDJnbFZwMW9oN3Vzb0QxWTBacG1ENUZEbTR2bXhVbDc4Zy14aUhtc2JtOGNFT09UTmhzMlBUbVB30gHYAUFVX3lxTE84UnlrUnZnd3M1cVZmTGpFa0VOb21NNFN2TWluLXl3bXprVS11LTExYVlYTHlFX0tDRVJOd3pLNm10YkFRSFVQSVY3TzdYbEJzSU9XYUN0MkIxVW1qTHF0M08xRzl5T25zVUgzNkhJejQtYmlQQURrMHRSaVppcm5CY3Z2aU5NSng4RkVIczY5Tko2dmlBR1p1dUdGVnB3ZDlmVFdtNmw5b1VFdWliZVF5RzR3U3E1dWkxcFRfU1ktcGJnelR3SzY3MmdZTnhWNUZKbS1pNDA2UQ?oc=5</content>
+• No birth record of CJP’s Saurav Das in Puducherry: Passport office to Delhi High Court - The Indian Express — The regional passport office informed the Delhi High Court that no official birth record exists for CJP member Saurav Das in Puducherry. (Cockroach Janta Party protests (Google News search))
+  🔗 https://news.google.com/rss/articles/CBMivwFBVV95cUxOX1BxN2xnVmVURVZ3ZUVsVnFQYjN1MmQtNEk1eVFNVTJQSGVrdzY3ZlR0TWNVbnZQOFJDVmRMQVpQTks0XzIxRmpHZENWaFFVVTZ0dDlQQ1BUZHpGQW4xWWN1dXlEWDJ6MXpJTERiaTgxV3YtdDg1djh1UHo4MkRNOGNZMzN0LU5JNlJieThSWDBESlFJR003S05tekxDVGNBNEtXSHI3Wmg0anVfbGg4NnpDbktWZnRETy1DSW5yWdIBxgFBVV95cUxPMkppZGNfUW9sR3hHQkR1N3o3ZTBtZ2dkU3JXZ3dzRzV4Sk1HaVkwLUJ1TEV5U1ByU2Foc3VZaG1mdnAxcW1VV1k4ZzI4c0ZCdUkyeGI3SjgtX3hnekNOTUxvRlI4TWVtNmJwOG9vTDRORjN2a0V0UHRBamdjNlVreXhQVUhJTUJ5LVBOZ3RQQllOZmNXZ0FxeWZMcUJYNUFQMlFzaGFfZUhTMWxDS01iWkZOYjJFYk1kRU1IZElZbnB4cXh2TVE?oc=5
+• Wearing ‘save farmers’ T-shirt, CJP founder Abhijeet Dipke appears before Mumbai Police after summons | India News - Hindustan Times — Cockroach Janta Party founder Abhijeet Dipke appeared before Mumbai Police after being summoned over an unauthorized protest staged at Shivaji Park. (Cockroach Janta Party protests (Google News search))
+  🔗 https://news.google.com/rss/articles/CBMi-gFBVV95cUxQMi0wczRiWk1Lb3JNZnNucS1BNjFSNS02ZHh6ZlhuQnM5c1lQSUhYQ18zTFhydnBnOW55a2lFR1B4anhtMmhubHhzLV9fdXdTVmZiNU9vWVEybFRpdDZ2WG9fT0NreklyWVcxTnczb3FHOGd0LVpkS3Exd283WmdhZ1lQaFBXOEhRX3I2clZDdFdhX2tYOHZ4bE1WdGFCVWZDRUVjQ3ZiVkhhRHRDeHByQ25mSGRyRkMycjhFd1RzMXR1OWlxRXYyZ3NnNmFDWUNNbUVuRWpjcG5EaDI4RG5MWm5DZG5ITVNtdmhDdDc5a0tkTjdXTkRrbE1B0gH_AUFVX3lxTE1lcktKYXRpdjh4SWlRUGZfYUwxNjk5Qy1aaWplYkJEUUZBZ3NpZzU1Qzhzc3NXUTVzQjN2Q0hmWklXTEhWZkswOUZXbkFNeGRUSVlvdW5vNlB1eTBQMkkyTEI2bmNYSGVoWWZxdGJNdDEwVzdzbWUycTZvR0hSbFZuVktENDRBa1JHajZtcTlsVnlEQXdPZHBBSktLcnJmTlJvTkFpTDcwc2drejZqakUteHE3dzdYNkNsY1NEa1E4cW5RMFE1MHNNWG1tQjlQVlFGcnFXeDI1Z0VEdnp1TFpqd01JT09KY3ZXM21xSVd0dUl3T3FWYzVCNlE2SWt5cw?oc=5</content>
   </entry>
   <entry>
     <id>urn:briefing:briefing-15-Dec-2026</id>
