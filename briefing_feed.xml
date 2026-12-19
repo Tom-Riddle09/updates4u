@@ -3,7 +3,68 @@
   <id>urn:briefing:personal-daily-briefing</id>
   <title>My Daily Briefing</title>
   <link rel="self" href="https://raw.githubusercontent.com/Tom-Riddle09/updates4u/main/briefing_feed.xml"/>
-  <updated>2026-12-16T18:12:39Z</updated>
+  <updated>2026-12-19T13:28:47Z</updated>
+  <entry>
+    <id>urn:briefing:briefing-19-Dec-2026</id>
+    <title>Daily Briefing — 19 Dec 2026</title>
+    <updated>2026-12-19T13:28:47.938963+00:00</updated>
+    <published>2026-12-19T13:28:47.938963+00:00</published>
+    <content type="text">📰 Daily Briefing — 19 Dec 2026
+
+💼 CAREER (Cybersecurity + Employed Individual)
+• Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP — Google Project Zero demonstrated that a critical Linux kernel TCP flaw can be exploited over a standard single connection even when Multipath TCP is disabled. (The Hacker News)
+  🔗 https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html
+• Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft — Multiple vulnerabilities in the LiteLLM open-source AI gateway allow callers with any valid key to seize administrative control and access stored provider API credentials. (The Hacker News)
+  🔗 https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html
+• Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers — CISA added two actively exploited vulnerabilities in the Acronis Backup plugin for cPanel and WHM to its Known Exploited Vulnerabilities catalog. (The Hacker News)
+  🔗 https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html
+• Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs — Threat actors are actively exploiting eight vulnerabilities in Mitel MiCollab and MiVoice Business solutions, including critical remote code execution flaws. (The Hacker News)
+  🔗 https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html
+
+💰 FINANCE (India + Global)
+• Greed and Fear: Don't fight the Fed! Jefferies' Chris Wood flags a big Wall Street trap that could hit stocks in 2027 — Jefferies strategist Christopher Wood warned that persistent inflation and rising US debt costs may prompt the Federal Reserve to keep interest rates elevated through 2027 rather than cutting to support markets. (LiveMint Markets)
+  🔗 https://www.livemint.com/market/stock-market-news/greed-and-fear-dont-fight-the-fed-jefferies-chris-wood-flags-a-big-wall-street-trap-that-could-hit-stocks-in-2027-11797670487129.html
+• Bitcoin’s world of peril deepens as safe bonds offer nearly 5% — Rising US Treasury yields approaching 5% and a strengthening dollar are pulling capital away from Bitcoin and other non-yielding digital assets. (Economic Times Markets)
+  🔗 https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/bitcoins-world-of-peril-deepens-as-safe-bonds-offer-nearly-5/articleshow/136873197.cms
+• Nifty stuck in 25,000-26,100 range; consolidation may likely continue — The Nifty benchmark closed lower for the week and remains trapped in a 25,000 to 26,100 consolidation range amid mixed sectoral performance. (Economic Times Markets)
+  🔗 https://economictimes.indiatimes.com/markets/stocks/news/nifty-stuck-in-25000-26100-range-consolidation-may-likely-continue/articleshow/136873341.cms
+• Gold's biggest plot twist of 2026: Sharp rally, brutal crash and 3 lessons on momentum, volatility, geopolitics — Gold prices fell roughly 30% from their January peaks, highlighting substantial market volatility and leaving the metal down approximately 6% on the year. (LiveMint Markets)
+  🔗 https://www.livemint.com/market/commodities/golds-biggest-plot-twist-of-2026-sharp-rally-brutal-crash-and-3-lessons-on-momentum-volatility-geopolitics-11797679430323.html
+
+🇮🇳 INDIA NEWS
+• Asansol's Unanswered Prayers — A methane gas explosion at the Chinakuri No. 3 underground coal mine in West Bengal has claimed at least 42 lives, with recovery and rescue efforts still ongoing. (PeekTV (independent media, YouTube))
+  🔗 https://www.youtube.com/shorts/tA7TnIc6XaM
+• India-EU FTA: What Gets Cheaper?#peektv #news #India-EUFTA #shorts — India and the European Union have concluded negotiations on a free trade agreement that will lower tariffs across consumer goods, agricultural products, and pharmaceuticals. (PeekTV (independent media, YouTube))
+  🔗 https://www.youtube.com/shorts/zyZcpEWOrCU
+• Andhra Pradesh govt. working out a plan to set up Social Stock Exchange, says Chief Minister Chandrababu Naidu — The Andhra Pradesh government is preparing a framework to establish a SEBI-regulated Social Stock Exchange to mobilize funding for public welfare and development projects. (The Hindu - National)
+  🔗 https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-govt-working-out-a-plan-to-set-up-social-stock-exchange-says-chief-minister-chandrababu-naidu/article71835095.ece
+• When Classrooms Become De@th Traps: School Floor Caves In #peektv #news #shorts — A classroom floor collapsed into a pit during lessons at a government school in Madhya Pradesh's Sehore district, leaving multiple students injured. (PeekTV (independent media, YouTube))
+  🔗 https://www.youtube.com/shorts/2Oh2Y3tXbnI
+
+🌍 WORLD NEWS
+• Ukraine strikes Russian bridge to Crimea, Russia says — Ukrainian forces launched a strike against a Russian rail bridge connecting mainland Russia to occupied Crimea, temporarily halting train traffic. (BBC World)
+  🔗 https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&amp;at_campaign=rss
+• Why is the world fighting over AI chips? — Major world powers are increasingly enforcing strict border controls and export restrictions on advanced artificial intelligence semiconductors. (Al Jazeera)
+  🔗 https://www.aljazeera.com/economy/2026/12/19/why-is-the-world-fighting-over-ai-chips?traffic_source=rss
+• Iraq seizes Kataib Hezbollah weapons: Inside the push to disarm groups — Iraq's prime minister dissolved three paramilitary brigades affiliated with Kataib Hezbollah as part of an ongoing state effort to disarm Iran-backed militias. (Al Jazeera)
+  🔗 https://www.aljazeera.com/news-analysis/2026/12/19/iraq-seizes-kataib-hezbollah-weapons-inside-the-push-to-disarm-groups?traffic_source=rss
+• Fiji extends state of disaster as El Niño fuels severe drought — Fiji extended its national state of disaster as severe El Niño-induced drought pushed over 65% of its monitored water sources to critical levels. (BBC World)
+  🔗 https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&amp;at_campaign=rss
+
+🎬 VENTURE (AI &amp; Content Creation)
+• Muse Realtime Voice — Meta introduced Muse Realtime Voice, a low-latency speech synthesis model featuring over 200 preset voices for conversational and content generation workflows. (Product Hunt - AI category)
+  🔗 https://www.producthunt.com/products/meta-ai
+
+🔥 ON-GOING EVENTS
+• After dizzying rise and setback, Cockroach Janta Party rethinks strategy - The Indian Express — The Cockroach Janta Party is reassessing its operational strategy following initial rapid expansion and recent political pushback. (Cockroach Janta Party protests (Google News search))
+  🔗 https://news.google.com/rss/articles/CBMixgFBVV95cUxNU3N1UkRJWFNQa2M5X0ZySF9YTnBRaVVpMlRwZEhDbkFHbmZNdTUzOF8wWEl5VUJsbjZCSHZSVUQ3QXctdlhJSFR4cklYSmU0QnU5MWJLWEwxSmZYV2t2cTl1YUhfTXM2aWhnSU9YX0VQREhuMERydW5zSHJNbmJDbDlzdXREUlEtVmRZNS1IN0JYSGNoR05oUE13amt4MnNTYXlWNlBhRW90Y3dBOVA4Y09TcVBVU2pLWEtIdWxKWGpGQzhaRFHSAcwBQVVfeXFMTmRpMko4WjA1eEhrb3R6ZzFhUm9qMGlzaW96RlZidnIwbmU0d0NhdFNHdDUyWjdTU2NRTHhXbXBxR0xZRUctUnlod3hONVFUNHRtS1BVZEJ5ZnJjTnpwWEdoNUtuRmJlb283T1hzWTJkMlVZOTNnM1JfSXVid29ZU2FLSV9qaDBXRkMyOV9leHdqWHQ2SnpRVnhFY2lrQTNDc09FU0FpMWxtbDV1YnRXRVV6VkJVdUN4ZzlFbkN1dTQxVllqUzJ4VC0tT1Z2?oc=5
+• Saurav Das tells Delhi HC he is entitled to passport with only mother's name, questions travel restrictions despite valid passport - ANI News — Saurav Das moved the Delhi High Court affirming his right to a passport bearing solely his mother's name while challenging state travel restrictions. (Cockroach Janta Party protests (Google News search))
+  🔗 https://news.google.com/rss/articles/CBMingJBVV95cUxPMFJNTk1oTFZyOFVxRnFFSjlrTDlCbUpNcmtPWi1fVF9uaVBLSDBsQlEtZ1BUR280Z3dqMzY2UENDQ3M4QlB6a3pmYnJzenZhZl9BQ1N2bG1ZTmxTOENlTklMdVNLS2JCMTcyaE5mNXprUC1oMVZhX2U5QmllLUZac2tSQkVheTh3TFc5SUtKYzExY3hnY2liaWFpbWJTM0ZzTE8zWnpjMmhWRTRBMGJmbGVOUjVERTRncVg2aEQxRTZHN2pFMDg4UXZFWXJoZDEtaVJ6Tmc0Mmw4bGxEQm1LNWhRdzFFTjhhemxUUVZzaWMxT2lVa2lIdlFfYXkzaUxRakozV2h4NDludWFldHVnbllmc2hUUjRrZjdNTjhR?oc=5
+• Delhi High Court seeks CJP’s Ratna Singh’s response in contempt case - The Hindu — The Delhi High Court sought a formal response from CJP leader Ratna Singh regarding ongoing contempt of court proceedings. (Cockroach Janta Party protests (Google News search))
+  🔗 https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSGtWN1lUU1NERzJfQkhWSjVYT0syd1piSzc2d0s5d1hiTTFBcTJfWDZrd3NnRW1HOXFxRTdsMVgxbzlGUkNhYzdJS2ZIWm9JSXUyelF4WWhFcEtnR2t3NFRqbzdidmJrNk1vdk1nQVN2aG42b0NRV1o3RlVYWTI0eFhOdnRaNm1rdi1XV0NqLXk0R2tGY2pJWC1rd1BlX21VUV9VQ1pERWxGdFE1VGxZbTZUY1MwQTNQNmZiZDcwQmVqNmxHZEtfWtIBzwFBVV95cUxNT0JQT2tydXVQLW9EVmppZEhCNEcwS2tySlBLaUFaTlhSLTFtdlBVVTNtcnhiYVlYMm5JSzBLNExzLUNPZDRnWGRWc0VBQzEzRFBRMzR0eHhIRjhEYy10N1YzQVJCSTRPamxIam5ERzN0eWRmNjBJZGFNUEJWSk5IOUFjTjFtcVMxZF9wZVBVaGdoZndOZ1h0MER4TUZ4eU5iR0VfTE5MMjRSeXZSN3FyalhZaFBpWUZGbHF0WTFHWFJlWVQtcndkWFljWHR1d0E?oc=5
+• CJP founder Abhijeet Dipke questioned over Oct 2 protest at Mumbai's Shivaji Park; criticises Fadnavis' Rs - The Economic Times — Police interrogated CJP founder Abhijeet Dipke regarding demonstrations organized at Mumbai's Shivaji Park. (Cockroach Janta Party protests (Google News search))
+  🔗 https://news.google.com/rss/articles/CBMipAJBVV95cUxQS3ZITXZyM09rRS1mb2ZMdDZraDlfVWVVam1FWVlnYWctckF5QkFGY19HWTNWLWc5R29ack43YmJqeU9yNkVmenM2ZXpwZ3Nyc2JGY29hYjZXMVdvX1hsbHNDTk13QWs4ZXZ0dG9jdUhNVTNQdW1Va0oxT2lJWFNYbTBJVVJTOWJIMU1xbHJybGIyVWFJODVudEVNYkpLcjBRS2lEekE1dzZPMy1tcnpwYU8wcng0MXUwMlpRak5zS2hiNzJPSmRjeDN0R2RjcG40Q0hmdGs3VmhMQ2N0WDNYUUpiYm40alM1ZUJERi1fMWxHUVlxUS0xWDNvVC1rZmNsdklYSnVYRmlmSHJhRnNXOGNEUGdYbHVTZnhzbVN0VlJTNWtB0gGqAkFVX3lxTE9Objg3RlpkQTBUdG5UTjV5dS1Na0hDT0FMWnRVREI0MnZUTHBqZ0toTmN5TnFUUDEycWFKMmxkaU5FNXhIZ2h0YWFvUFBVbzJLQkhHM01KTUxMZjIwcG1NNDk4R1pSQ0x2ZmFZaDZVbnNXTGFueENvWDF2SFVqZDRBOUZ4bmVWdlRlNGFRbWFfZHhTVXJMVmZrN1g0SmZFYmdzTUhkMF9DYTA4WGVkX056bHhQMkxMVlJMYWZESHV0UHoxcUt3Sjh1OHZ4QWxZS3lXeDA3aXdRbl9GTGVGZjQ4Z0laZWFoVk5vZVU3amNHVW5fTVdzV3FQa08tQ1RYR2ZfZ2Y1a0kxVGRBMFRpc2Nfd1JKZ19KWHY1aFdZb1piem5IMjcwMkgyTWc?oc=5</content>
+  </entry>
   <entry>
     <id>urn:briefing:briefing-16-Dec-2026</id>
     <title>Daily Briefing — 16 Dec 2026</title>
