@@ -3,7 +3,64 @@
   <id>urn:briefing:personal-daily-briefing</id>
   <title>My Daily Briefing</title>
   <link rel="self" href="https://raw.githubusercontent.com/Tom-Riddle09/updates4u/main/briefing_feed.xml"/>
-  <updated>2026-12-20T13:36:24Z</updated>
+  <updated>2026-12-25T14:59:00Z</updated>
+  <entry>
+    <id>urn:briefing:briefing-25-Dec-2026</id>
+    <title>Daily Briefing — 25 Dec 2026</title>
+    <updated>2026-12-25T14:59:00.314627+00:00</updated>
+    <published>2026-12-25T14:59:00.314627+00:00</published>
+    <content type="text">📰 Daily Briefing — 25 Dec 2026
+
+💼 CAREER (Cybersecurity + Employed Individual)
+• Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords — North Korea's Lazarus Group has deployed an upgraded BLINDINGCAN backdoor containing tools to decrypt credentials from Chrome and Edge. (The Hacker News)
+  🔗 https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html
+• Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL — A compromised bot account briefly pointed the download link for Eclipse Temurin 17 JDK builds to an external server using legitimate signatures. (The Hacker News)
+  🔗 https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html
+• Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian — Researchers uncovered a rogue backdoor embedded inside Debian and Ubuntu's core anacron package capable of executing arbitrary code with root privileges. (The Hacker News)
+  🔗 https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html
+• PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers — PaperCut alerted customers that internet-exposed NG and MF print management servers are facing active zero-day exploitation via multi-step attacks. (The Hacker News)
+  🔗 https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html
+
+💰 FINANCE (India + Global)
+• Rupee likely to hover near 92-94/$ as dollar stays firm: UBI — Union Bank projects the Indian rupee to fluctuate between 92 and 94 per US dollar next month as strong dollar demand persists. (Economic Times Markets)
+  🔗 https://economictimes.indiatimes.com/markets/forex/rupee-likely-to-hover-near-92-94/-as-dollar-stays-firm-ubi/articleshow/137032227.cms
+• China's yuan weakens as US chip curbs threaten renewed trade tensions — The Chinese yuan retreated as proposed US semiconductor restrictions heightened concerns of renewed international trade conflict. (Economic Times Markets)
+  🔗 https://economictimes.indiatimes.com/markets/forex/chinas-yuan-weakens-as-us-chip-curbs-threaten-renewed-trade-tensions/articleshow/137032164.cms
+• Banking cyber attack: Bank of Maharashtra, Indian Bank, CSB, Bank of India; stocks to watch when market opens on Monday — Multiple Indian public and private lenders face operational and market scrutiny following a wave of coordinated cyberattacks. (LiveMint Markets)
+  🔗 https://www.livemint.com/market/stock-market-news/banking-cyber-attack-bank-of-maharashtra-indian-bank-csb-bank-of-india-stocks-to-watch-when-market-opens-on-monday-11798197675883.html
+• Mint Explainer | Inside CBI’s investigation involving a Sebi official — The CBI launched an investigation into allegations that an official at market regulator SEBI accepted illicit payments to manipulate an IPO audit report. (LiveMint Markets)
+  🔗 https://www.livemint.com/market/mint-explainer-inside-the-c2c-sebi-corruption-case-11798187475192.html
+
+🇮🇳 INDIA NEWS
+• Karnataka drafts ‘Ruthu Taare’ policy to put midlife women’s health on public radar — Karnataka introduced a draft health policy proposing annual check-ups and specialized clinics for women aged 35 and older. (The Hindu - National)
+  🔗 https://www.thehindu.com/news/national/karnataka/karnataka-drafts-ruthu-taare-policy-to-put-midlife-womens-health-on-public-radar/article71856505.ece
+• Onion prices crash to ₹25 to ₹35 per kg amid market glut in Karnataka; further dip likely — Onion prices in Karnataka fell sharply to ₹25–₹35 per kilogram following heavy supply arrivals from Maharashtra and local farming districts. (The Hindu - National)
+  🔗 https://www.thehindu.com/news/national/karnataka/onion-prices-crash-to-25-to-35-per-kg-amid-market-glut-in-karnataka-further-dip-likely/article71856733.ece
+• Raghav Chadha Demands Greater Transparency from Food Delivery Platforms in Parliament #peektv #news — A Rajya Sabha MP called for strict regulatory transparency regarding algorithmic pricing and escalating platform fees charged by major food delivery services. (PeekTV (independent media, YouTube))
+  🔗 https://www.youtube.com/shorts/NXUUeGHNO2c
+• Lok Sabha Passes Three Bills to Amend GST Laws, 331 Sanitation Worker Deaths in Five Years, and More — The Lok Sabha passed three amendment bills adjusting India's goods and services tax legal framework. (The Wire (via Kill the Newsletter))
+  🔗 https://kill-the-newsletter.com/feeds/pni5uc05xl0drh97xuxn/entries/rb7ef5rolr6iyvzsy6ixcpwnq06q33xe8aqzkmug.html
+
+🌍 WORLD NEWS
+• Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it — A brief holiday ceasefire largely held between Russian and Ukrainian forces despite mutual accusations of violations and no formal extension agreement. (BBC World)
+  🔗 https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&amp;at_campaign=rss
+• China warns of global economic chaos over US chip law — China warned that impending US semiconductor legislation could destabilize international trade and global supply chains. (BBC World)
+  🔗 https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&amp;at_campaign=rss
+• Demand for cash jumps in Canada after cyber-attack warning — Canadian banks experienced a surge in cash withdrawals after officials advised citizens to prepare emergency funds against potential cyber disruptions. (BBC World)
+  🔗 https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&amp;at_campaign=rss
+• At least 19 people killed in suicide bombing at Pakistan funeral — A suicide bombing targeting a funeral gathering in northwest Pakistan killed at least 19 individuals. (BBC World)
+  🔗 https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&amp;at_campaign=rss
+
+🎬 VENTURE (AI &amp; Content Creation)
+• Sound Generation in ChatGPT and Codex — A new sound generation feature was introduced to generate realistic audio assets for games, video productions, and animations. (Product Hunt - AI category)
+  🔗 https://www.producthunt.com/products/chatgpt
+
+🔥 ON-GOING EVENTS
+• CJP finds foothold in Rajasthan’s tribal belt as 39 sarpanches join outfit, 35 from Gen Z - The New Indian Express — Thirty-nine local sarpanches from Rajasthan's tribal areas formally joined the Cockroach Janta Party, expanding the group's regional base. (Cockroach Janta Party protests (Google News search))
+  🔗 https://news.google.com/rss/articles/CBMi4wFBVV95cUxNdUFJRGF1WWFMSExpVktVS0lOYWcySng1SDcwczlKZEFLcTZwWGVIaEN3S0hnSVg5dG9NZXEtMnJLRi00SXhZVUpCRjVuNHdPQWx5cHlnaFdxVE1ROTAwUnFseXZUbVBFUHUxdERLRkhxMEFaUmVDU0ZwOHRUUVVXc3Y4cXptTlVicVc4S1NORjJBbjJSZ2FLMU9qRVFWdkZKNXFKcmZQd05TYjQwdWlvWjhoUGZKZlFmUHRKVG1Qeml1VE02ZDlRcXcxWDNJTFdlNmpzWmY0OVVGamVmZ2NJOE5mVdIB8AFBVV95cUxORXFreGNpNldpcXNQU0tuRUpnSFNzSVZGVjU3eXQwN21VdEZvMmwxakdRNUhKVzY1dEh6ckJzV0NkMzV4OUZOZGV0VUhiTDlHdmpGTVMyRXpWa1gyQWFiUy13aG1TNWFPdUVEUkVubDNDeHlhZDBPVm1nb19YeGlIUjNQLXpZUkFiSndpXzFDNW54NEtBd2ZjVk9saVhZbGRxX2hNM0dteENQTTI3ZHJjMmV2czZid3JZVkxQeTI5bzBpU3NyWVZ5eEZvSXhRMGR0dHdENS1LY3VCR0taSXh3Z1loZF85WU1qei04cUZrckM?oc=5
+• NOW, ALLEGATIONS OF MISBEHAVIOUR AT OCT 2 CJP PROTEST - Mumbai Mirror — Fresh allegations of public misbehaviour have emerged concerning an earlier demonstration held by the Cockroach Janta Party. (Cockroach Janta Party protests (Google News search))
+  🔗 https://news.google.com/rss/articles/CBMiowFBVV95cUxQTC1vc21uYmFHYnl1RTB1VkR3algwWEtxOG5SVXpQSG1lTjBCSHE0WmIyckM3S2NKam16dUxzdXdLWFc5MzlWVm5EbmVJXzMwVlNGN3ZRWUZ1MnJYbFZVRFRRczBrZE9KaXY3UnFMNW82OUppNzZlSEpBSE9kb0syRDRsYjhCVWNQNy1BYThMaF93ZER1Y1dnVWpmRnFZeTF3LTdF?oc=5</content>
+  </entry>
   <entry>
     <id>urn:briefing:briefing-20-Dec-2026</id>
     <title>Daily Briefing — 20 Dec 2026</title>
