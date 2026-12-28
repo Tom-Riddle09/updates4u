@@ -3,7 +3,60 @@
   <id>urn:briefing:personal-daily-briefing</id>
   <title>My Daily Briefing</title>
   <link rel="self" href="https://raw.githubusercontent.com/Tom-Riddle09/updates4u/main/briefing_feed.xml"/>
-  <updated>2026-12-25T14:59:00Z</updated>
+  <updated>2026-12-28T17:59:29Z</updated>
+  <entry>
+    <id>urn:briefing:briefing-28-Dec-2026</id>
+    <title>Daily Briefing — 28 Dec 2026</title>
+    <updated>2026-12-28T17:59:29.063315+00:00</updated>
+    <published>2026-12-28T17:59:29.063315+00:00</published>
+    <content type="text">📰 Daily Briefing — 28 Dec 2026
+
+💼 CAREER (Cybersecurity + Employed Individual)
+• Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation — Hackers backdoored nine versions of the AdalFlow Python library on PyPI with a persistent credential stealer. (The Hacker News)
+  🔗 https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html
+• Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled — Apache fixed a critical flaw in ActiveMQ Classic that allows unauthenticated remote code execution on brokers with WebSockets enabled. (The Hacker News)
+  🔗 https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html
+• Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups — A critical authentication bypass flaw in Cacti allows attackers to create permanent admin accounts on affected Nginx and PHP-FPM setups. (The Hacker News)
+  🔗 https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html
+• React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget — Attackers exploited a vulnerability to breach LiteLLM infrastructure, steal master API keys, and generate high-budget unauthorized virtual keys. (The Hacker News)
+  🔗 https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html
+
+💰 FINANCE (India + Global)
+• Upbeat dollar drags rupee to one-month low, forward premiums slide — The Indian rupee fell 0.6% to a one-month low against the US dollar amid geopolitical tensions and elevated crude demand. (Economic Times Markets)
+  🔗 https://economictimes.indiatimes.com/markets/forex/forex-news/upbeat-dollar-drags-rupee-to-one-month-low-forward-premiums-slide/articleshow/137107008.cms
+• India bonds hemmed in by oil risks, cash crunch — Indian government bonds remained subdued due to high oil prices and a substantial liquidity deficit in the banking system. (Economic Times Markets)
+  🔗 https://economictimes.indiatimes.com/markets/bonds/india-bonds-hemmed-in-by-oil-risks-cash-crunch/articleshow/137111981.cms
+• US stocks drop on China bill jitters, Cuba strikes; chipmakers fall — US tech and chipmaker stocks declined amid concerns over proposed restrictions on semiconductor exports to China. (Economic Times Markets)
+  🔗 https://economictimes.indiatimes.com/markets/us-stocks/news/us-stocks-drop-on-china-bill-jitters-cuba-strikes-chipmakers-fall/articleshow/137116007.cms
+• Gold, Silver prices forecast 2027: Dollar strength, Fed rate hike bets cloud recovery prospects | Experts shares rates — Gold and silver prices retreated under pressure from a firm US dollar and expectations of future Federal Reserve rate hikes. (LiveMint Markets)
+  🔗 https://www.livemint.com/market/gold-silver-prices-forecast-2027-dollar-strength-fed-rate-hike-bets-cloud-recovery-prospects-experts-shares-rates-11798457493852.html
+
+🇮🇳 INDIA NEWS
+• Winter Session of Parliament Day 5 LIVE: Rahul Gandhi accuses Modi government of attacking Adivasi rights; Rajya Sabha passes Railways (Amendment) Bill — The Rajya Sabha passed the Railways (Amendment) Bill during Parliament's Winter Session amid debate over tribal rights. (The Hindu - National)
+  🔗 https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-rajya-sabha-live-updates-congress-bjp-tribal-rights-narendra-modi-rahul-gandhi/article71863791.ece
+• GST amendments will help small businesses, says Finance Minister — The Finance Minister stated that newly proposed GST amendments are designed to ease compliance burdens for small enterprises. (The Hindu - National)
+  🔗 https://www.thehindu.com/news/national/parliament-approves-3-gst-amendment-bills/article71865179.ece
+• Seven Nagas gunned down in Manipur’s Kamjong district — Seven Tangkhul Naga individuals were ambushed and killed by suspected militants in Manipur's Kamjong district. (The Hindu - National)
+  🔗 https://www.thehindu.com/news/national/manipur/nagas-gunned-down-in-manipur-kamjong-district/article71866301.ece
+• West Bengal To Meghalaya: India's Deadly Coal Mines Swallowing Workers | Peek TV Explained — Two separate coal mine explosions in West Bengal and Meghalaya killed nearly 60 workers, highlighting persistent illegal mining hazards. (PeekTV (independent media, YouTube))
+  🔗 https://www.youtube.com/watch?v=qCKRLDziy3g
+
+🌍 WORLD NEWS
+• Major airlines halt flights to Cuba after US air strikes — Major airlines halted or rerouted flights across Cuban airspace following US military strikes on the island. (Al Jazeera)
+  🔗 https://www.aljazeera.com/economy/2026/12/28/major-airlines-halt-flights-to-cuba-after-us-air-strikes?traffic_source=rss
+• Trump says he will not sign bill that puts tight limits on AI chip exports — Donald Trump stated he will allow legislation curbing advanced AI chip exports to China to take effect without his signature. (BBC World)
+  🔗 https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&amp;at_campaign=rss
+• Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles — Ukraine conducted operational long-range strikes against Russia utilizing domestically manufactured ballistic and cruise missiles. (BBC World)
+  🔗 https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&amp;at_campaign=rss
+• Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh — Ousted Bangladeshi Prime Minister Sheikh Hasina was turned back at the Indian border amid violent clashes and protests. (BBC World)
+  🔗 https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&amp;at_campaign=rss
+
+🔥 ON-GOING EVENTS
+• Delhi HC refuses to order investigation into CJP and AISA’s funding - Scroll.in — The Delhi High Court rejected a petition seeking an investigation into the funding sources of the Cockroach Janta Party and AISA. (Cockroach Janta Party protests (Google News search))
+  🔗 https://news.google.com/rss/articles/CBMioAFBVV95cUxNTlRnVTJkWGNlTXV3VzVNNmJDRGMyTFZIbklvaklZaU91Rk9WNVZfQ0VQamk5Rnh4aXE4Qk9QNUZXcDBqQ3BxLU90Si1Ya2pKNmVfVFJ6M0dDcl9tLUdUSlpoQmljMW9kUk90N3QzNGtkOV9rZHJjMjI5RF96dFhZaWw3aFNwMG50ZHdtOWgtY3VJTVV4Nm5PZ1VhNGgzUjFM0gGmAUFVX3lxTE9aSGpzRkQzLUJtYzhId0Fremp3UHpNcVVMRTE3Z0oxeVh1elJyN3c4WGtOMC1uajdGdS00dzBvVFdEV0o2WWdLa2RMNmg1OXlRZ3BsRko5OXVENHNDbmJuT0wtdGR3WC1ydjNBV3U4QXBHVk5fQnJ2NUtxUkZ5SXpUN0NMWHFOLVoyRVM0a2U4LVFFU2VXOVJjOWZUYUowRkhBR1ROZGc?oc=5
+• Cockroach Janta Party to launch four-day farmers' outreach in Maharashtra - The Federal — The Cockroach Janta Party announced plans to launch a four-day outreach campaign across Maharashtra addressing farmers' concerns. (Cockroach Janta Party protests (Google News search))
+  🔗 https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWUpiYk5ocG9tMWFWMW4zbHRYa2NubWtyTzc3cFJWbmJHRVNURVluc3gwNTFNS3o4aVMzY0NKSEo4aXNFYlFvZUpRZ3BNQjRtRlBMNkI4NmRnSk1KSVZkSU5zTXBLV1J6NE1Bb1JZN3pmNkx1WFJaVnFvMUs5VEpWZjJIREg5NkhyNUY0Ul9mS2pPSnVIMjB6UEE0WVJaZ1RCb0VpWEZuMVJUbEc0WE1tS0FQM2NuX2dub3hlNFpGZUZnaGtHWHhMRkFFV05pTkU2?oc=5</content>
+  </entry>
   <entry>
     <id>urn:briefing:briefing-25-Dec-2026</id>
     <title>Daily Briefing — 25 Dec 2026</title>
