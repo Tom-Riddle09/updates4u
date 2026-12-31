@@ -3,7 +3,70 @@
   <id>urn:briefing:personal-daily-briefing</id>
   <title>My Daily Briefing</title>
   <link rel="self" href="https://raw.githubusercontent.com/Tom-Riddle09/updates4u/main/briefing_feed.xml"/>
-  <updated>2026-12-28T17:59:29Z</updated>
+  <updated>2026-12-31T15:36:47Z</updated>
+  <entry>
+    <id>urn:briefing:briefing-31-Dec-2026</id>
+    <title>Daily Briefing — 31 Dec 2026</title>
+    <updated>2026-12-31T15:36:47.205884+00:00</updated>
+    <published>2026-12-31T15:36:47.205884+00:00</published>
+    <content type="text">📰 Daily Briefing — 31 Dec 2026
+
+💼 CAREER (Cybersecurity + Employed Individual)
+• GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions — GitHub deployed an emergency fix for a security vulnerability that could have enabled threat actors to compromise Actions CI/CD workflows. (The Hacker News)
+  🔗 https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html
+• CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut — CISA added eight actively exploited vulnerabilities impacting Trellix HX, VMware vCenter, and PaperCut to its Known Exploited Vulnerabilities catalog. (The Hacker News)
+  🔗 https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html
+• Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts — Zoho confirmed that attackers breached customer records after hijacking two employee accounts through social engineering. (The Hacker News)
+  🔗 https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html
+• Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds — Threat actors launched an automated mass-exploitation campaign against a critical Citrix NetScaler authentication bypass vulnerability to hijack thousands of sessions. (The Hacker News)
+  🔗 https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html
+
+💰 FINANCE (India + Global)
+• Indian bonds suffer worst year since 2022 on oil shock, rate hikes — Indian sovereign bonds endured their worst annual performance in four years driven by surging oil prices and 75 basis points in RBI interest rate hikes. (Economic Times Markets)
+  🔗 https://economictimes.indiatimes.com/markets/bonds/indian-bonds-suffer-worst-year-since-2022-on-oil-shock-rate-hikes/articleshow/137201377.cms
+• SEBI notifies eight-year tenure cap for depository MDs, tighter gold and silver ETF storage norms — SEBI introduced an eight-year tenure limit for depository managing directors and tightened physical custody standards for gold and silver ETFs. (Economic Times Markets)
+  🔗 https://economictimes.indiatimes.com/markets/stocks/news/sebi-notifies-eight-year-tenure-cap-for-depository-mds-tighter-gold-and-silver-etf-storage-norms/articleshow/137199444.cms
+• Sebi overhauls SME IPO framework; minimum application size cut to Rs 1 lakh — SEBI revised its SME IPO framework by halving the minimum application size to ₹1 lakh while introducing stricter issuer operating profit requirements. (Economic Times Markets)
+  🔗 https://economictimes.indiatimes.com/markets/stocks/news/sebi-overhauls-sme-ipo-framework-minimum-application-size-cut-to-rs-1-lakh/articleshow/137199366.cms
+• Stock Market 2026 Returns: Sensex, Nifty fall over 3% each; check top 10 gainers and losers — The Sensex and Nifty fell over 3% in 2026, ending a decade-long consecutive annual winning streak for Indian benchmark equities. (LiveMint Markets)
+  🔗 https://www.livemint.com/market/stock-market-news/stock-market-2026-returns-sensex-nifty-fall-over-3-each-check-top-10-gainers-and-losers-11798720051365.html
+
+🇮🇳 INDIA NEWS
+• Cotton traders, ginning mills gear up for four-day nationwide strike from January 1 — Cotton traders and ginning mills announced a nationwide four-day strike beginning January 1 to protest compliance burdens under new GST reverse charge rules. (The Hindu - National)
+  🔗 https://www.thehindu.com/news/national/andhra-pradesh/cotton-traders-ginning-mills-gear-up-for-four-day-nationwide-strike-from-january-1/article71877187.ece
+• ‘We hardly have 19,000 employees…’: Why ISRO chief believes private participation is must — The ISRO chief highlighted that expanding private commercial partnerships is essential to scale operations beyond the agency's 19,000-person workforce. (Indian Express - India)
+  🔗 https://indianexpress.com/article/india/isro-will-not-be-privatised-but-private-sector-vital-to-build-thousands-of-satellites-chief-v-narayanan-11028594/
+• Aadhaar email update free till December 31, 2027: UIDAI extends fee waiver — UIDAI has extended the fee waiver for updating email addresses in Aadhaar profiles through December 31, 2027. (Indian Express - India)
+  🔗 https://indianexpress.com/article/india/aadhaar-email-update-free-till-december-2027-uidai-11028482/
+• Child found alive as Gurez rescuers battle heavy snowfall that killed 65 — Rescue teams in Kashmir's Gurez valley recovered a surviving child as operations continued following severe snowfall and avalanches that killed 65 people. (Indian Express - India)
+  🔗 https://indianexpress.com/article/india/gurez-avalanche-bandipora-kashmir-bodies-recovered-toll-fear-11028568/
+
+🌍 WORLD NEWS
+• Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes — Global crude oil prices spiked over 6% after Iran issued military readiness warnings amid reports of planned U.S. strikes. (BBC World)
+  🔗 https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&amp;at_campaign=rss
+• Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way — Russia and Ukraine exchanged hundreds of prisoners of war during an active 48-hour New Year ceasefire. (BBC World)
+  🔗 https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&amp;at_campaign=rss
+• Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help — U.S. airstrikes in Cuba triggered widespread civilian concern across Havana over potential military escalation. (BBC World)
+  🔗 https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&amp;at_campaign=rss
+• Trump signs legislation to ban Chinese cars from US market — President Trump signed legislation prohibiting the import and sale of Chinese-made automobiles in the United States citing national security. (BBC World)
+  🔗 https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&amp;at_campaign=rss
+
+🎬 VENTURE (AI &amp; Content Creation)
+• ActionMeshV2 by Meta — Meta released ActionMeshV2, a generative tool capable of converting standard video footage into animated 3D models. (Product Hunt - AI category)
+  🔗 https://www.producthunt.com/products/meta
+• Stem Fission by Meta — Meta launched Stem Fission, an audio isolation tool that automatically splits mixed audio into separate vocal, drum, bass, and instrumental stems. (Product Hunt - AI category)
+  🔗 https://www.producthunt.com/products/meta
+• Unsloth Creative Studio — Unsloth Creative Studio launched an integrated suite enabling local generation of AI images, video, and audio. (Product Hunt - AI category)
+  🔗 https://www.producthunt.com/products/unsloth
+
+🔥 ON-GOING EVENTS
+• Cockroach Janta Party: India's new generation of protesters - Frontline Magazine — Frontline examined the rapid rise of the Cockroach Janta Party youth movement and its mobilization of nationwide public protests. (Cockroach Janta Party protests (Google News search))
+  🔗 https://news.google.com/rss/articles/CBMirAFBVV95cUxOYmNLS3ZnZ0R5MlY4WG5OdXhfeTZwbjdmbGt1X2FHTUY5WjE5QVpRY2k0UFlCU3BQQ0w3TlRpdFJueGk5TDFUM1Y2N2tMTklYMGFzbWJwUWw3eHFKODktbFBEN1NBRDFHa2VzWkFiMU9RZU0wS0dmWTNpRVVacmcwb29sYy1ZU0E5aGNXVVVuUlY5RkxNOXdrVzFQTXRTczdZUUNRenFBVnhzWG400gGzAUFVX3lxTE1jVVdfUDN0bFloVGFudWVYOTdObFFfN1NqaktpcW1MSXVpZkt6TERVc0drNDZMTlZDcGVxY1NNOTU0VnFsV3M0RXFzWlhMSnJ5WEw0ZDV0QzdiWk1pMjJSSFR0TnZEekcxc21hZkhWRjluSFRvNzgtTDhUanJpaGgzSmNJV1RZVjU3T0hlMDFjTHlGbE4wRlJ5d0VNRHFPdmw3ZHJHaEpobk1mWDB5cl9qNWdJ?oc=5
+• What next for India’s ‘cockroach’ youth movement - Financial Times — The Financial Times reported on the organizational roadmap and political trajectory of India's student-led 'cockroach' protest movement. (Cockroach Janta Party protests (Google News search))
+  🔗 https://news.google.com/rss/articles/CBMihAFBVV95cUxNTUctaF8yR09VY0ZxU3VWRFZsNUhPa09vOWg2dm9pVnNfVTdnY3NLMVNna3ozWk12OWxZU282bEJzWXdPVWg5QTRodS1HZGdwY3ZZeUtDWkFxQkVpNmFwQVJXQU9pOTlVZVE2XzlxRHBQQnBwLXNOVm9uY0dKbWludFlEb1k?oc=5
+• Year of the cockroach: how India’s ‘parasites’ weakened strongman Modi - The Observer — The Observer profiled how grassroots youth dissent led by the 'cockroach' movement has challenged the central government's policy agenda. (Cockroach Janta Party protests (Google News search))
+  🔗 https://news.google.com/rss/articles/CBMitwFBVV95cUxQZjluck8za3FEalRTUElhd2U4NlVkRUk5elZjZEhscFBpdHFLTGg0N2d4aGVoRk9ScE9ENXo3RnZvZF9jd0FFdG5tYjVqMmpUZG8xbFFpSlFjMFBmZFpyUXE3Ujl5aU5uUV9GMldLZTVIT2hZSjROZ3ZKcXY2VEhXZDR6UGxwZ1o4NTRLSHBpUC1ZYUItOC1jMzZ6UTBMcWNtTkxMdmxrVFlGY3BGUHFDdGwtTWhrcmM?oc=5</content>
+  </entry>
   <entry>
     <id>urn:briefing:briefing-28-Dec-2026</id>
     <title>Daily Briefing — 28 Dec 2026</title>
