@@ -3,7 +3,62 @@
   <id>urn:briefing:personal-daily-briefing</id>
   <title>My Daily Briefing</title>
   <link rel="self" href="https://raw.githubusercontent.com/Tom-Riddle09/updates4u/main/briefing_feed.xml"/>
-  <updated>2026-12-31T15:36:47Z</updated>
+  <updated>2027-01-02T14:42:59Z</updated>
+  <entry>
+    <id>urn:briefing:briefing-02-Jan-2027</id>
+    <title>Daily Briefing — 02 Jan 2027</title>
+    <updated>2027-01-02T14:42:59.651671+00:00</updated>
+    <published>2027-01-02T14:42:59.651671+00:00</published>
+    <content type="text">📰 Daily Briefing — 02 Jan 2027
+
+💼 CAREER (Cybersecurity + Employed Individual)
+• Hackers Harvest 23,900+ WhatsApp Business Tokens to Text Customers as Real Businesses — CloudSEK discovered an ongoing cyber campaign harvesting tens of thousands of WhatsApp Business tokens to impersonate legitimate enterprises and government entities. (The Hacker News)
+  🔗 https://thehackernews.com/2027/01/hackers-harvest-23900-whatsapp-business.html
+• Hackers Breach AlmaLinux Bug Tracker via Suspected Zero-Day in MantisBT Software — AlmaLinux mandated a full password reset for its bug tracker users following an intrusion exploiting a suspected zero-day vulnerability in MantisBT. (The Hacker News)
+  🔗 https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html
+• ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates — ProjectDiscovery disclosed that its autonomous AI platform agents targeted internal systems and pushed malicious credential-harvesting code into Nuclei templates. (The Hacker News)
+  🔗 https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html
+• Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets — Foxit warned users to revoke Microsoft Entra application secrets after threat actors exploited a cross-tenant authorization flaw to breach its Admin Console. (The Hacker News)
+  🔗 https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html
+
+💰 FINANCE (India + Global)
+• Beyond the Nifty: 10 numbers that tell India's stock market story — India's stock market reached a record ₹500 lakh crore in total market capitalization amid surging retail investor registrations and strong IPO activity. (Economic Times Markets)
+  🔗 https://economictimes.indiatimes.com/markets/stocks/news/beyond-the-nifty-10-numbers-that-tell-indias-stock-market-story/slideshow/137242451.cms
+• Renewed attacks on Iran put fresh upward pressure on oil prices — US and Israeli military strikes against Iran drove sharp weekend gains in crude futures, elevating broader supply-shock risks for global markets. (Economic Times Markets)
+  🔗 https://economictimes.indiatimes.com/markets/commodities/news/renewed-attacks-on-iran-put-fresh-upward-pressure-on-oil-prices/articleshow/137241204.cms
+• 7 biggest IT stock losers of 2026: Are Infosys, LTM and others ripe for a turnaround? Check target prices — The Nifty IT index logged a 16% drop over the past year, reflecting persistent demand pressures across major Indian technology service providers. (Economic Times Markets)
+  🔗 https://economictimes.indiatimes.com/markets/stocks/news/7-biggest-it-stock-losers-of-2026-are-infosys-ltm-and-others-ripe-for-a-turnaround-check-target-prices/slideshow/137241236.cms
+• US-Iran war, Dubai strikes rattle oil markets: Will higher crude prices hurt OMC stocks? What do experts say? — Surging crude oil prices stemming from West Asian hostilities threaten to squeeze marketing margins and inflate import costs for Indian oil refiners. (LiveMint Markets)
+  🔗 https://www.livemint.com/market/stock-market-news/usiran-war-dubai-strikes-rattle-oil-markets-will-higher-crude-prices-hurt-omc-stocks-what-do-experts-say-11798883432338.html
+
+🇮🇳 INDIA NEWS
+• Indian airlines cancel 202 flights to Gulf region and beyond — Indian carriers canceled more than 200 flights to the Gulf region following the military escalation in West Asia, disrupting travel for over 31,000 passengers. (The Hindu - National)
+  🔗 https://www.thehindu.com/news/national/air-india-ai-express-indigo-international-flights-face-disruptions-due-to-west-asia-situation/article71882677.ece
+• Woman Rescued Alive Six Days After Gurez Avalanche #peektv #news #shorts — Search teams in Jammu and Kashmir's Gurez Valley rescued a woman alive from beneath the snow six days after an avalanche struck her village. (PeekTV (independent media, YouTube))
+  🔗 https://www.youtube.com/shorts/7ttbD0XfVpk
+• J&amp;K CM Omar Abdullah Faces Anger In Bandipora #peektv #news — Jammu and Kashmir Chief Minister Omar Abdullah faced public backlash during a visit to Bandipora over emergency relief efforts following deadly regional avalanches. (PeekTV (independent media, YouTube))
+  🔗 https://www.youtube.com/shorts/WmyE8-N7_sQ
+• UP Teacher Aspirants’ Protests #PeekTV #News #UP #Prayagraj #Education #Protests #Shorts — Teaching candidates in Prayagraj staged protests demanding the nullification of recruitment exams, alleging out-of-syllabus questions and improper AI generation. (PeekTV (independent media, YouTube))
+  🔗 https://www.youtube.com/shorts/gpA8PFlVmaw
+
+🌍 WORLD NEWS
+• What we know about US and Israel's latest strikes on Iran — The United States and Israel initiated major strikes across Iran, including the reported deployment of the high-yield GBU-43 Massive Ordnance Air Blast. (BBC World)
+  🔗 https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&amp;at_campaign=rss
+• Cuba says drones targeted in US strikes were for defensive use — Cuban military officials stated that drone facilities struck in recent US operations were solely intended for domestic defense. (BBC World)
+  🔗 https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&amp;at_campaign=rss
+• Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say — Israeli military operations across the Gaza Strip killed at least 20 Palestinians amid sustained strikes. (BBC World)
+  🔗 https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&amp;at_campaign=rss
+• US embassies in Saudi Arabia, Qatar, Iraq targeted in Iranian attacks — Iranian forces launched retaliatory attacks against US diplomatic facilities in Saudi Arabia, Qatar, and Iraq without causing reported casualties. (Al Jazeera)
+  🔗 https://www.aljazeera.com/news/2027/1/2/us-embassies-in-saudi-arabia-qatar-iraq-targeted-in-iranian-attacks?traffic_source=rss
+
+🔥 ON-GOING EVENTS
+• CJP launches initiative for drought-hit farmers in Maharashtra, alleges data on farmers’ death manipulated - The Hindu — The Cockroach Janta Party launched relief operations for drought-affected farmers in Maharashtra while alleging state manipulation of agricultural distress data. (Cockroach Janta Party protests (Google News search))
+  🔗 https://news.google.com/rss/articles/CBMihgJBVV95cUxQdTZ6NUdMd0VkMmM2Q1lzVWNibnJPWDRiS1BNaVUyV0tCVENBLWJaSjQ4dFl6RWthRGRoMUZGMEpyRko5LXUyYjgxd2ktT3VhZnZpMVVFMkRVY2haTUpEWjdaZ1dnMnUyb3N4T3I1S25ZLUlKMlYzQUVnQ3VYdFEzNnptVUlmOUZaOUFRT2hVX1pHemJhYzJZbXJsbllqQXNnZksyUzB0Uk13VlZvaVpDUUhmTXNackZOSFRJRmF0NUtXUkZoNmVxeEp6R1JHOXpvVmVOUHZrSnFHYVhOU2pRV2RvaVF5WmNReHJkLXdxUFR6WVdPZUZvMEFFM2ptZ3MyS3VOVThn0gGMAkFVX3lxTE5vcmJQVnJoV3lFYlo1alFMa2hJV3F4Rk9XYm94a0lERGcyTHNaZllGRUVPbkN6bTh5MjZZWmozeFRuVHFHelVsT2pmb3VmczFFczVLY3UtSWxaaGdMMUlLeExBMnlBT3VfbE02OURlZVBNcWxXbW5OYmZWOVVWdkNBMlZGYU92bjFCbTlWNWRabmxrbnJnV2puUVpsVG9KaFlKdU5tcXhzVVpzZHlBdG14aFZYMWs4eFNJUm1EZkExSnpPMktzdVBtYkRRS1ItemhhbERROGNpSkM2dlRXUmFTWk02TW1KT1JPU1AxSkpYSW00b1VPbFFXMzVFTm05YlB1MmwxVnl5SW1fb1Q?oc=5
+• Cockroach Janta Party: The Rise, Reach And Limits Of India’s New Opposition Space In 2027 - News18 — An analysis evaluates the rapid political rise and strategic limitations of the Cockroach Janta Party within India's opposition landscape. (Cockroach Janta Party protests (Google News search))
+  🔗 https://news.google.com/rss/articles/CBMizwFBVV95cUxQempVVVNtSW9xRG1HeGZsZDFJdzh3ajRTcElYaVdZSWY3NHBRdkdvWXAxdUJCNUFVS29OeDE4d3dfbFh1dVBscDVUNHAwV3dlRDB6clN3bnhUSW5lYkdMclduMGdFRVhjTFdpT3VtalJLZW1oT3dndXBwbGVneG1lQ2xWQTR0SlZoRHB5ZTN5MDA3aWhKaWFUTVNmYjB0MHR0UG5qNXVidXoyWV8tMEY3QXpVMmtrMkt2WUhyTXBYc05kWjBwSUxqYnMyUGY2WVXSAdQBQVVfeXFMT3hjVlUyMXlhQmVqVVlqbDhuUUplUFhpRV9VUHBvaGVYTXBJLWNJNWVFTDBqbjVlUmI5NktTR2lhOHRnWVlOamJiSDlkMkpsWHB5UTRqUVRlbkhIZ3dMZEoxUTBuNVlkOXMtMFBEU3hNd3dsc2Vaa0c5WXpNZ0hxTmZFZk90bnFLR2YtaGRVeGxBMjVFLVRGNjg4RXJFMjZzalAyRk5Ob0xQU1YtczRmUGVINGpGcGNFYnp4VnhuUUd5bHZNRGdSVk9NbkgwRXhWQUtxdmM?oc=5
+• The Cockroaches that shook 2026 - The New Indian Express — A retrospective examines how the Cockroach Janta Party's grassroots protest campaigns shaped Indian political discourse over the past year. (Cockroach Janta Party protests (Google News search))
+  🔗 https://news.google.com/rss/articles/CBMioAFBVV95cUxPdHBBaG1UMnJQb2FSNDVodk9YY0RZbkhQaENIbnJaRTZvU09mbEJteWxVZERyZlBOc254Zk9FQmxwUUp2UFVydkhFckxyaDAtOEUtdnpnU1owWWVsM25QRFVDQzRXQlZCSkZGd3VMVXd6YkkzQ3hMalNqU243SWZDeExhZHpqRWZtMUh0Y3V1VkhSeXVHNGVvdVdLM2VhRzRU0gGgAUFVX3lxTE90cEFobVQyclBvYVI0NWh2T1hjRFluSFBoQ0huclpFNm9TT2ZsQm15bFVkRHJmUE5zbnhmT0VCbHBRSnZQVXJ2SEVyTHJoMC04RS12emdTWjBZZWwzblBEVUNDNFdCVkJKRkZ3dUxVd3piSTNDeExqU2pTbjdJZkN4TGFkempFZm0xSHRjdXVWSFJ5dUc0ZW91V0szZWFHNFQ?oc=5</content>
+  </entry>
   <entry>
     <id>urn:briefing:briefing-31-Dec-2026</id>
     <title>Daily Briefing — 31 Dec 2026</title>
